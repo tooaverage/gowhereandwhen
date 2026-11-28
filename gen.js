@@ -397,7 +397,7 @@ function indexPage() {
     <p class="eyebrow"><i data-lucide="globe" class="ic"></i> Destinations</p>
     <p class="kicker" style="margin-top:12px">Where to go, and when</p>
     <h1>${poly('Best time to visit, by country')}</h1>
-    <p class="lead" style="margin:14px 0 26px">Pick a destination for a month by month weather rating, its high and low seasons, any hazards, and the best months to go. Or explore them all on the <a href="../index.html">interactive world map</a>.</p>
+    <p class="lead" style="margin:14px 0 26px">Pick a destination for a month by month weather rating, its high and low seasons, any hazards, and the best months to go. Or explore them all on the <a href="../index.html">interactive world map</a>. On a budget? See the <a href="../cheapest/">cheapest countries to travel</a>.</p>
     <div class="row">
         ${chips}
     </div>
@@ -418,7 +418,7 @@ function indexPage() {
 fs.writeFileSync(path.join('country', 'index.html'), indexPage());
 
 // Sitemap
-const urls = ['https://gowhereandwhen.com/', 'https://gowhereandwhen.com/country/'].concat(CONTENT.map(c => 'https://gowhereandwhen.com/country/' + c.slug + '/'));
+const urls = ['https://gowhereandwhen.com/', 'https://gowhereandwhen.com/country/', 'https://gowhereandwhen.com/cheapest/'].concat(CONTENT.map(c => 'https://gowhereandwhen.com/country/' + c.slug + '/'));
 const sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
   + urls.map((u, i) => '  <url>\n    <loc>' + u + '</loc>\n    <lastmod>' + BUILD_DATE + '</lastmod>\n    <changefreq>' + (i ? 'monthly' : 'weekly') + '</changefreq>\n    <priority>' + (i ? '0.8' : '1.0') + '</priority>\n  </url>').join('\n')
   + '\n</urlset>\n';
@@ -434,6 +434,7 @@ const llms = '# When To Go\n\n'
   + '## Pages\n\n'
   + '- [World map](https://gowhereandwhen.com/): pick a month, see where the weather is good across ' + DATA.length + ' countries.\n'
   + '- [Best time to visit, by country](https://gowhereandwhen.com/country/): the full list of country guides.\n'
+  + '- [Cheapest countries to travel](https://gowhereandwhen.com/cheapest/): daily backpacker budgets compared.\n'
   + CONTENT.map(c => '- [Best time to visit ' + c.name.replace(/^the /, '') + '](https://gowhereandwhen.com/country/' + c.slug + '/): ' + c.desc).join('\n') + '\n\n'
   + '## Notes\n\n'
   + '- Ratings use climate normals for one representative hub city per country, so coastal versus inland and north versus south will vary.\n'

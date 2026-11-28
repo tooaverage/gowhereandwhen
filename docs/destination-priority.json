@@ -65,6 +65,13 @@
       "arrivals2024Approx": 16370000,
       "source": "Republic of Korea Ministry of Culture, Sports and Tourism, 2024 inbound tourists, retrieved 25 October 2026",
       "url": "https://www.mcst.go.kr/english/statistics/statistics.jsp?pType=03"
+    },
+    {
+      "iso": 634,
+      "name": "Qatar",
+      "visitors2024Approx": 5080000,
+      "source": "Qatar Tourism, 2024 international visitors, retrieved 28 November 2026; visitor definition has not been matched to the original UN Tourism arrivals series",
+      "url": "https://www.qatartourism.com/en/news-and-media/press-releases/2024-year-of-milestones-for-qatar-tourism"
     }
   ],
   "nextCandidateNote": "Dated national series support candidates after the original top ten, but definitions and missing countries prevent a verified full rank. Malaysia reports 25,016,698 tourist arrivals, Vietnam about 17.6 million international visitor arrivals, and Morocco about 17.4 million international tourists in 2024. Do not compare hotel nights or all border trips as if they were tourist arrivals."

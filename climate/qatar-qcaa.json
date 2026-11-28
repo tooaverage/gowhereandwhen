@@ -1,0 +1,14 @@
+{
+  "iso": 634,
+  "station": "Doha International Airport",
+  "lat": 25.2464,
+  "lng": 51.5689,
+  "provider": "Qatar Civil Aviation Authority, Meteorological Department",
+  "period": "1992-2021",
+  "url": "https://fliphtml5.com/hkwdv/uigw/Climatological_Atlas/",
+  "table": "Climatological Atlas, Figure 2, printed pages 24-25; mean of daily maximum, mean of daily minimum, and mean monthly rainfall. Atlas text lists December to January with reversed decimal digits; values were transcribed into January to December order.",
+  "units": { "hi": "°C", "lo": "°C", "pr": "mm" },
+  "hi": [22.6, 24.0, 27.7, 33.2, 39.4, 42.2, 42.4, 41.4, 39.2, 35.6, 29.7, 24.8],
+  "lo": [14.8, 15.8, 18.5, 23.0, 28.0, 30.5, 32.1, 31.8, 29.7, 26.5, 22.0, 17.2],
+  "pr": [11.2, 10.6, 17.1, 6.0, 1.2, 0.0, 0.0, 0.0, 0.0, 2.8, 10.8, 17.6]
+}

@@ -6,6 +6,34 @@
    ========================================================================= */
 const CONTENT = [
 
+  { slug: 'qatar', iso: 634, name: 'Qatar',
+    hub: { city: 'Doha', lat: 25.2854, lng: 51.5310, zoom: 11, iata: 'DOH' },
+    title: 'Best Time to Visit Qatar: Doha Weather by Month',
+    desc: 'Compare Doha’s 1992–2021 monthly highs, lows and rain. Choose cooler months for outdoor sights and plan indoor time in summer.',
+    heroLead: '<strong>November to March</strong> brings cooler days for Doha walks and desert trips. <strong>June to September</strong> is very hot; plan indoor visits.',
+    intro: [
+      'The score uses Doha weather. It cannot describe every coast or desert site, and it does not rate sea conditions.',
+      'Compare your dates with the local forecast. Summer heat can make long outdoor plans hard.',
+    ],
+    regions: [
+      { icon: 'landmark', h: 'Doha sights', p: 'Try November to March for Souq Waqif and Corniche walks. Museums offer indoor time in hotter months.' },
+      { icon: 'sun', h: 'Desert trips', p: 'Choose the cooler months for outdoor trips. Check current tour conditions before you go.' },
+      { icon: 'waves', h: 'Coast', p: 'Doha’s weather record cannot tell you sea conditions. Check the local forecast for beach or boat plans.' },
+    ],
+    bestFor: [
+      { h: 'Outdoor sights', p: 'Compare November to March for cooler Doha days.' },
+      { h: 'Museums', p: 'Indoor visits work around the summer heat.' },
+      { h: 'Desert trips', p: 'Plan for the cooler season and check current conditions.' },
+    ],
+    whatsOn: [],
+    faq: [
+      { q: 'When is a good time to visit Qatar?', a: 'For outdoor plans, compare November to March. Doha is much hotter from June to September.' },
+      { q: 'How hot is Doha in July?', a: 'The 1992–2021 average daily high at Doha International Airport is 42.4°C.' },
+      { q: 'Does Qatar get rain in summer?', a: 'The Doha station averaged no rain from June to September in this record. That is not a forecast.' },
+    ],
+    markers: [],
+  },
+
   { slug: 'malta', iso: 470, name: 'Malta',
     hub: { city: 'Valletta', lat: 35.8992, lng: 14.5141, zoom: 12, iata: 'MLA' },
     title: 'Best Time to Visit Malta: Weather by Month',

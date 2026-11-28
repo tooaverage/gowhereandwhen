@@ -10,34 +10,33 @@
 
 - [World map](https://gowhereandwhen.com/): pick a month, see where the weather is good across 202 countries.
 - [Best time to visit, by country](https://gowhereandwhen.com/country/): the full list of country guides.
-- [Cheapest countries to travel](https://gowhereandwhen.com/cheapest/): daily backpacker budgets compared.
-- [Best time to visit Japan](https://gowhereandwhen.com/country/japan/): Compare Japan by region: spring blossoms, November colour in Honshu, summer in Hokkaido and winter snow.
-- [Best time to visit USA](https://gowhereandwhen.com/country/usa/): Compare monthly weather in eight US cities. The best month depends on your region and plans.
+- [Best time to visit Japan](https://gowhereandwhen.com/country/japan/): The best time to visit Japan is spring, late March to May for cherry blossom, and November for autumn colour.
+- [Best time to visit USA](https://gowhereandwhen.com/country/usa/): May and September are the best all-round months to visit the USA, with mild weather across most regions.
 - [Best time to visit Canada](https://gowhereandwhen.com/country/canada/): The best time to visit Canada is summer, June to August, for warm days and long light, with September and October a quieter, golden alternative.
 - [Best time to visit UK](https://gowhereandwhen.com/country/uk/): Compare London, Edinburgh, Cardiff and Belfast weather by month. Summer is warmest, but rain varies by place.
-- [Best time to visit Germany](https://gowhereandwhen.com/country/germany/): Compare Berlin weather with German city, Alpine and event seasons. Oktoberfest runs September 18 to October 3 in 2027; Christmas market dates vary by city.
+- [Best time to visit Germany](https://gowhereandwhen.com/country/germany/): The best time to visit Germany is May to September for mild weather and full event calendars, with Oktoberfest in late September and Christmas markets from late November.
 - [Best time to visit France](https://gowhereandwhen.com/country/france/): The best time to visit France is spring, April to June, and early autumn, September to October, with mild weather and lighter crowds.
 - [Best time to visit Italy](https://gowhereandwhen.com/country/italy/): The best time to visit Italy is spring, April to June, and September to October, with warm, dry days and lighter crowds.
 - [Best time to visit Spain](https://gowhereandwhen.com/country/spain/): The best time to visit Spain is spring, April to June, and autumn, September to October, with warm days and moderate crowds.
-- [Best time to visit Greece](https://gowhereandwhen.com/country/greece/): Compare monthly weather for Athens, Thessaloniki, Corfu, Heraklion and Rhodes. Choose a Greek destination before choosing a travel month.
-- [Best time to visit Portugal](https://gowhereandwhen.com/country/portugal/): Compare monthly highs and rain in Lisbon, Porto, Faro and Évora. See how Portugal’s coast and interior differ.
-- [Best time to visit Mexico](https://gowhereandwhen.com/country/mexico/): Compare monthly weather in Mexico City, Cancun, Oaxaca, Puerto Vallarta and Cabo San Lucas before choosing a trip month.
+- [Best time to visit Greece](https://gowhereandwhen.com/country/greece/): The best time to visit Greece is May to June and September to October, with warm, dry weather, swimmable seas and fewer crowds than the July to August peak.
+- [Best time to visit Portugal](https://gowhereandwhen.com/country/portugal/): The best time to visit Portugal is spring, March to May, and autumn, September to October, with warm, sunny days and lighter crowds.
+- [Best time to visit Mexico](https://gowhereandwhen.com/country/mexico/): The best time to visit Mexico is the dry season, November to April, with sunny, comfortable weather.
 - [Best time to visit Iceland](https://gowhereandwhen.com/country/iceland/): The best time to visit Iceland is summer, June to August, for mild weather, open roads and the midnight sun, while September to March is northern-lights season.
-- [Best time to visit Thailand](https://gowhereandwhen.com/country/thailand/): Compare Bangkok, Chiang Mai, Phuket and Ko Samui weather by month. Rain peaks at different times on Thailand’s two coasts.
+- [Best time to visit Thailand](https://gowhereandwhen.com/country/thailand/): The best time to visit Thailand is the cool, dry season from November to February, with warm, sunny days.
 - [Best time to visit Peru](https://gowhereandwhen.com/country/peru/): The best time to visit Peru and Machu Picchu is the dry season, May to September, with clear skies in the Andes.
 - [Best time to visit Australia](https://gowhereandwhen.com/country/australia/): The best time to visit Australia is spring, September to November, and autumn, March to May, for mild weather in Sydney and the south.
 - [Best time to visit New Zealand](https://gowhereandwhen.com/country/new-zealand/): The best time to visit New Zealand is summer, December to March, for warm, long days, with autumn a quieter, golden alternative.
 - [Best time to visit Indonesia](https://gowhereandwhen.com/country/indonesia/): The best time to visit Bali and much of Indonesia is the dry season, April to October, with sunny days and calm seas. The wet season runs November to March.
 - [Best time to visit Vietnam](https://gowhereandwhen.com/country/vietnam/): The best time to visit Vietnam overall is spring and autumn, March to April and October to November, when the whole country is reasonable.
-- [Best time to visit India](https://gowhereandwhen.com/country/india/): The best time to visit India is the cool, dry season from October to March, with comfortable weather across most of the north and centre.
-- [Best time to visit South Korea](https://gowhereandwhen.com/country/south-korea/): Compare South Korea weather by place and month. Spring and autumn suit city walks; summer brings heat and rain.
-- [Best time to visit Turkey](https://gowhereandwhen.com/country/turkey/): Compare Turkey weather by region and month. Spring and autumn suit Istanbul and Cappadocia; summer is hot on the coast.
-- [Best time to visit Croatia](https://gowhereandwhen.com/country/croatia/): Compare monthly weather for Split, Dubrovnik, Rovinj and Zagreb. Coastal and inland conditions differ.
+- [Best time to visit India](https://gowhereandwhen.com/country/india/): Compare monthly highs and rain in Delhi, Jaipur, Mumbai, Goa and Kochi. Choose an India region before a travel month.
+- [Best time to visit South Korea](https://gowhereandwhen.com/country/south-korea/): The best time to visit South Korea is spring, April to June, for cherry blossom, and autumn, September to November, for clear skies and fiery foliage.
+- [Best time to visit Turkey](https://gowhereandwhen.com/country/turkey/): The best time to visit Turkey is spring, April to May, and autumn, September to October, with warm, comfortable weather and fewer crowds.
+- [Best time to visit Croatia](https://gowhereandwhen.com/country/croatia/): Compare monthly weather in Split, Dubrovnik, Rovinj and Zagreb. The Split weather score does not cover every region.
 - [Best time to visit Switzerland](https://gowhereandwhen.com/country/switzerland/): Compare Zurich, Geneva, Lugano and Zermatt by month. Summer suits many hikes; check each mountain route and lift before travelling.
-- [Best time to visit Netherlands](https://gowhereandwhen.com/country/netherlands/): Compare monthly weather near Amsterdam, the north and Zeeland coasts, and Maastricht. Tulips often peak in mid April.
+- [Best time to visit Netherlands](https://gowhereandwhen.com/country/netherlands/): Compare four KNMI station averages by month, from the Amsterdam area to the coast and South Limburg.
 - [Best time to visit Ireland](https://gowhereandwhen.com/country/ireland/): The best time to visit Ireland is late spring to early autumn, May to September, with the mildest weather, longest days and greenest landscapes.
 - [Best time to visit Norway](https://gowhereandwhen.com/country/norway/): The best time to visit Norway is summer, June to August, for the fjords, hiking and the midnight sun, while winter, late September to March, is northern-lights season in the north.
-- [Best time to visit Brazil](https://gowhereandwhen.com/country/brazil/): Compare Rio, Manaus and the Pantanal by season. Rio weather scores do not rate all of Brazil.
+- [Best time to visit Brazil](https://gowhereandwhen.com/country/brazil/): The best time to visit Rio and southern Brazil is the cooler, drier shoulder seasons of April to June and September to October.
 - [Best time to visit Argentina](https://gowhereandwhen.com/country/argentina/): The best time to visit Argentina is spring, September to November, and autumn, March to May, when Buenos Aires and the wine country are at their best.
 - [Best time to visit Colombia](https://gowhereandwhen.com/country/colombia/): The best time to visit Colombia is the drier months from December to March, with sunny weather on the Caribbean coast and in the cities.
 - [Best time to visit Costa Rica](https://gowhereandwhen.com/country/costa-rica/): The best time to visit Costa Rica is the dry season, December to April, with sunny weather and easy travel.
@@ -45,9 +44,9 @@
 - [Best time to visit Egypt](https://gowhereandwhen.com/country/egypt/): The best time to visit Egypt is the cooler months from October to April, with comfortable weather for the pyramids, the Nile and the temples.
 - [Best time to visit UAE](https://gowhereandwhen.com/country/uae/): The best time to visit Dubai and the UAE is the cooler months from November to March, with warm, sunny days ideal for the beach and the desert.
 - [Best time to visit Singapore](https://gowhereandwhen.com/country/singapore/): Singapore is warm and humid year round, with no real seasons, so any month works.
-- [Best time to visit China](https://gowhereandwhen.com/country/china/): Compare monthly weather in seven Chinese cities, from Harbin to Guangzhou. Beijing's weather score cannot describe every region.
+- [Best time to visit China](https://gowhereandwhen.com/country/china/): The best time to visit China is spring, April to May, and autumn, September to October, with mild, dry weather across most of the country.
 - [Best time to visit Morocco](https://gowhereandwhen.com/country/morocco/): The best time to visit Morocco is spring, March to May, and autumn, September to November, with warm, comfortable days for the cities, the desert and the mountains.
-- [Best time to visit Malaysia](https://gowhereandwhen.com/country/malaysia/): Compare 12 months of weather for Penang, Kota Bharu, Kuala Lumpur, Kuching and Kota Kinabalu. Malaysia's coasts have different rainy months.
+- [Best time to visit Malaysia](https://gowhereandwhen.com/country/malaysia/): Malaysia is warm and humid year round, with the best weather set by which coast you visit.
 - [Best time to visit Philippines](https://gowhereandwhen.com/country/philippines/): The best time to visit the Philippines is the dry season, December to May, with sunny weather and calm seas for the islands and beaches.
 - [Best time to visit Sri Lanka](https://gowhereandwhen.com/country/sri-lanka/): The best time to visit Sri Lanka depends on the coast: the west and south, including Colombo and Galle, are best from December to March, while the east coast is best from May to September.
 - [Best time to visit Cambodia](https://gowhereandwhen.com/country/cambodia/): The best time to visit Cambodia is the cool, dry season from November to February, ideal for Angkor Wat and comfortable sightseeing.
@@ -85,7 +84,6 @@
 - [Best time to visit Kiribati](https://gowhereandwhen.com/country/kiribati/): The best time to visit Kiribati is roughly June to October, the drier trade-wind months on Tarawa, with no cyclone season at all on the equator.
 - [Best time to visit Nauru](https://gowhereandwhen.com/country/nauru/): The best time to visit Nauru is June to September, the driest months on the world's least-visited island nation, with no cyclones this close to the equator.
 - [Best time to visit Guam](https://gowhereandwhen.com/country/guam/): The best time to visit Guam is the dry season, January to April, with reliable sun on Tumon Bay before the summer rains and typhoon season arrive.
-- [Best time to visit Saudi Arabia](https://gowhereandwhen.com/country/saudi-arabia/): Compare Riyadh, Jeddah and AlUla by month. Find cooler seasons for desert trips and learn why Aseer needs a separate check.
 
 ## Notes
 

@@ -2,7 +2,7 @@ const fs=require('node:fs'),path=require('node:path'),assert=require('node:asser
 const root=path.resolve(__dirname,'../public-dist'),origin='https://gowhereandwhen.com';
 const read=file=>fs.readFileSync(file,'utf8'),attrs=tag=>Object.fromEntries([...tag.matchAll(/([\w-]+)="([^"]*)"/g)].map(m=>[m[1],m[2]]));
 const urls=[...read(path.join(root,'sitemap.xml')).matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);
-const expectedUrls=require('../content.js').CONTENT.length+15;
+const expectedUrls=require('../content.js').CONTENT.length+16;
 assert.equal(urls.length,expectedUrls);assert.equal(new Set(urls).size,expectedUrls);
 const titles=new Set(),linked=new Set();
 for(const url of urls){const file=path.join(root,new URL(url).pathname,'index.html'),html=read(file);const tags=[...html.matchAll(/<(?:meta|link|a|script|img|iframe)\b[^>]*>/g)].map(m=>({type:m[0].match(/^<(\w+)/)[1],...attrs(m[0])}));
@@ -16,6 +16,48 @@ for(const url of urls)assert(linked.has(url),url+' orphaned');
 for(const dir of ['storybook','play','cartoon','bureau','prototypes','archive-v1','versions']){function walk(p){for(const d of fs.readdirSync(p,{withFileTypes:true})){const f=path.join(p,d.name);if(d.isDirectory())walk(f);else if(d.name.endsWith('.html'))assert(read(f).includes('noindex,follow'),f+' draft indexable');}}walk(path.join(root,dir));}
 assert(read(path.join(root,'404.html')).includes('noindex'));
 const sourceData=JSON.parse(read(path.resolve(__dirname,'../storybook/data.json'))),publicData=JSON.parse(read(path.join(root,'storybook/data.json')));
+const morocco=read(path.join(root,'country/morocco/index.html'));
+const moroccoSection=morocco.match(/<section class="guide-section" id="regions">([\s\S]*?)<\/section>/)?.[1];
+const moroccoSource=require('../climate/morocco-wmo.json');
+assert(moroccoSection&&((moroccoSection.match(/<tr>/g)||[]).length===13),'Morocco has a twelve-month place comparison');
+assert(moroccoSection.includes('older Marrakech inputs')&&moroccoSection.includes('miss mountain slopes, dunes'),'Morocco score and coverage limits');
+assert(!morocco.includes('across the cities, the desert and the mountains')&&!/[✦✿☀🌷]/u.test(morocco),'Morocco broad claim and pictographs removed');
+assert.deepEqual(publicData.find(r=>r.iso===504).markers,[],'Morocco runtime month markers removed');
+for(const city of moroccoSource){
+ assert(moroccoSection.includes(city.name)&&moroccoSection.includes(city.source.url),city.name+' station source visible');
+ assert.equal(city.source.period,'1991-2020');
+ for(const key of ['hi','lo','pr'])assert.equal(city[key].length,12,city.name+' '+key);
+}
+assert(read(path.join(root,'sitemap.xml')).includes('<loc>https://gowhereandwhen.com/country/morocco/</loc><lastmod>2026-11-25</lastmod>'),'Morocco sitemap lastmod');
+const india=read(path.join(root,'country/india/index.html'));
+const indiaSection=india.match(/<section class="guide-section" id="regions">([\s\S]*?)<\/section>/)?.[1];
+const indiaSource=require('../climate/india-imd.json');
+assert(indiaSection&&((indiaSection.match(/<tr>/g)||[]).length===13),'India has a twelve-month place comparison');
+assert(indiaSection.includes('The score above uses older Delhi inputs.')&&indiaSection.includes('miss the Himalaya, east India'),'India score and coverage limits');
+assert(indiaSection.includes('Swipe the table sideways')&&!india.includes('Best time to visit India for'),'India mobile table hint and concise sections');
+assert(!india.includes('most comfortable weather across most of the north and centre')&&!/[✦✿☀🌷]/u.test(india),'India broad season claim and pictographs removed');
+assert.deepEqual(publicData.find(r=>r.iso===356).markers,[],'India month controls have no stale event markers');
+for(const city of indiaSource){
+ assert(indiaSection.includes(city.name)&&indiaSection.includes(city.source.url),city.name+' station source visible');
+ assert.equal(city.source.period,'1991-2020');
+ for(const key of ['hi','lo','pr'])assert.equal(city[key].length,12,city.name+' '+key);
+}
+assert(read(path.join(root,'sitemap.xml')).includes('<loc>https://gowhereandwhen.com/country/india/</loc><lastmod>2026-11-24</lastmod>'),'India sitemap lastmod');
+const maltaData=sourceData.find(r=>r.iso===470),maltaSource=require('../climate/malta-nso.json');
+assert.equal(maltaData.slug,'malta','Malta guide must be linked from shared map data');
+for(const key of ['hi','lo','pr'])assert.deepEqual(maltaData[key],maltaSource[key],`Malta ${key} matches official source`);
+const malta=read(path.join(root,'country/malta/index.html'));
+assert(malta.includes('Luqa weather by month')&&malta.includes('Sources and weather limits')&&malta.includes(maltaSource.url),'Malta source and station scope');
+assert(!malta.includes('The quietest, cheapest stretch of the year.')&&!/[✦✿☀🌷]/u.test(malta),'Malta unsupported price claim and pictographs');
+assert(read(path.join(root,'sitemap.xml')).includes('<loc>https://gowhereandwhen.com/country/malta/</loc><lastmod>2026-11-20</lastmod>'),'Malta sitemap lastmod');
+const qatarData=sourceData.find(r=>r.iso===634),qatarSource=require('../climate/qatar-qcaa.json');
+assert.equal(qatarData.slug,'qatar','Qatar guide must be linked from shared map data');
+for(const key of ['hi','lo','pr'])assert.deepEqual(qatarData[key],qatarSource[key],`Qatar ${key} matches official source`);
+const qatar=read(path.join(root,'country/qatar/index.html'));
+assert(qatar.includes('Doha weather by month')&&qatar.includes('Sources and weather limits')&&qatar.includes(qatarSource.url),'Qatar source and station scope');
+assert(!qatar.includes('<h2>Best time to visit Qatar for</h2>'),'Qatar duplicate activity section removed');
+assert(!qatar.includes('The quietest, cheapest stretch of the year.')&&!/[✦✿☀🌷]/u.test(qatar),'Qatar unsupported price claim and pictographs');
+assert(read(path.join(root,'sitemap.xml')).includes('<loc>https://gowhereandwhen.com/country/qatar/</loc><lastmod>2026-11-28</lastmod>'),'Qatar sitemap lastmod');
 assert.deepEqual(publicData.map(({lead,...record})=>record),sourceData.map(({lead,...record})=>[36,704].includes(record.iso)?{...record,markers:[]}:record),'Weather data, scores, cities and map destinations preserved');
 const philippines=read(path.join(root,'country/philippines/index.html'));assert(philippines.includes('id="island-life"'));assert(philippines.includes('island-life.js'));assert(philippines.includes('data-booking-type="accommodation"'));
 const vietnam=read(path.join(root,'country/vietnam/index.html'));

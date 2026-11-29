@@ -888,6 +888,18 @@
       "editorialStatus": "needs-review"
     },
     {
+      "iso": 705,
+      "name": "Slovenia",
+      "arrivalsRank": null,
+      "slug": "slovenia",
+      "region": "Europe",
+      "hasGuide": true,
+      "cityCount": 4,
+      "sourcedCityCount": 4,
+      "regionalPrototype": false,
+      "editorialStatus": "needs-review"
+    },
+    {
       "iso": 90,
       "name": "Solomon Islands",
       "arrivalsRank": null,
@@ -2270,18 +2282,6 @@
     {
       "iso": 703,
       "name": "Slovakia",
-      "arrivalsRank": null,
-      "slug": null,
-      "region": "Europe",
-      "hasGuide": false,
-      "cityCount": 0,
-      "sourcedCityCount": 0,
-      "regionalPrototype": false,
-      "editorialStatus": "needs-review"
-    },
-    {
-      "iso": 705,
-      "name": "Slovenia",
       "arrivalsRank": null,
       "slug": null,
       "region": "Europe",

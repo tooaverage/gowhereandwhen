@@ -492,6 +492,23 @@ const DATA = [
 // edit it here.
 /* <places> */
 const PLACES = {
+  // Slovenia: ARSO station normals for the capital, lake area, coast and Soča Valley.
+  705: {
+    cities: [
+      { name: "Ljubljana", lat: 46.0655, lng: 14.5124, area: "Central city", hub: true,
+        hi: [4.1,7,12.3,17.2,21.8,25.8,27.9,27.6,21.8,16.1,9.6,4.2], lo: [-1.7,-1.2,2.4,6.3,10.6,14.4,16,15.9,11.7,7.9,3.9,-0.9], pr: [67,84,83,97,114,125,122,124,160,150,138,104],
+        source: { provider: 'ARSO', period: '1991–2020', url: 'https://meteo.arso.gov.si/uploads/probase/www/climate/table/sl/by_location/statistike_1950_2020/normale-192-Ljubljana_Bezigrad.html' } },
+      { name: "Lesce (Bled)", lat: 46.362, lng: 14.1718, area: "Lake Bled area",
+        hi: [3.9,6,10.6,15.3,19.9,23.7,25.7,25.4,20,14.8,8.9,4.3], lo: [-4.5,-3.7,-0.2,4,8.4,12.2,13.8,13.8,9.7,5.5,1.4,-3.3], pr: [61,71,84,87,102,120,125,117,147,145,158,111],
+        source: { provider: 'ARSO', period: '1991–2020', url: 'https://meteo.arso.gov.si/uploads/probase/www/climate/table/sl/by_location/statistike_1950_2020/normale-403-Lesce.html' } },
+      { name: "Portorož (Piran)", lat: 45.4753, lng: 13.616, area: "Piran coast",
+        hi: [9.3,10.5,14.2,18.3,22.7,27,29.4,29.5,24.7,19.6,14.5,10.4], lo: [1.3,1.3,4.2,7.7,11.9,15.6,17.4,17.4,13.8,10.2,6.5,2.4], pr: [54,62,56,64,74,78,59,71,122,110,122,87],
+        source: { provider: 'ARSO', period: '1991–2020', url: 'https://meteo.arso.gov.si/uploads/probase/www/climate/table/sl/by_location/statistike_1950_2020/normale-464-Letalisce_Portoroz.html' } },
+      { name: "Bovec", lat: 46.3317, lng: 13.5538, area: "Soča Valley",
+        hi: [4.8,7.5,12.1,16.3,20.6,24.6,27,27,21.5,16.1,9.9,5.1], lo: [-3.7,-2.9,0.7,4.4,8.6,12.2,13.7,13.7,9.9,5.9,1.7,-2.8], pr: [156,142,178,188,184,180,180,170,257,346,384,247],
+        source: { provider: 'ARSO', period: '1991–2020', url: 'https://meteo.arso.gov.si/uploads/probase/www/climate/table/sl/by_location/statistike_1950_2020/normale-58-Bovec.html' } },
+    ],
+  },
   // Germany: a north to south gradient, and the Alps are a climate of their own.
   276: {
     cities: [

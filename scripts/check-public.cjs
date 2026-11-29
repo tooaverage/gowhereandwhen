@@ -16,6 +16,23 @@ for(const url of urls)assert(linked.has(url),url+' orphaned');
 for(const dir of ['storybook','play','cartoon','bureau','prototypes','archive-v1','versions']){function walk(p){for(const d of fs.readdirSync(p,{withFileTypes:true})){const f=path.join(p,d.name);if(d.isDirectory())walk(f);else if(d.name.endsWith('.html'))assert(read(f).includes('noindex,follow'),f+' draft indexable');}}walk(path.join(root,dir));}
 assert(read(path.join(root,'404.html')).includes('noindex'));
 const sourceData=JSON.parse(read(path.resolve(__dirname,'../storybook/data.json'))),publicData=JSON.parse(read(path.join(root,'storybook/data.json')));
+const sloveniaSource=require('../climate/slovenia-arso.json'),sloveniaData=sourceData.find(r=>r.iso===705);
+assert.equal(sloveniaData.slug,'slovenia','Slovenia guide must be linked from the shared map');
+assert.equal(sloveniaData.cities.length,4,'Slovenia has four sourced city-map places');
+for(const key of ['hi','lo','pr'])assert.deepEqual(sloveniaData[key],sloveniaSource[0][key],`Slovenia Ljubljana ${key} matches ARSO`);
+for(let i=0;i<4;i++){
+ const city=sloveniaData.cities[i],station=sloveniaSource[i];
+ assert.equal(city.source.url,station.source.url,'Slovenia city station link');
+ for(const key of ['hi','lo','pr'])assert.deepEqual(city[key],station[key],`Slovenia ${station.station} ${key} matches ARSO`);
+}
+const slovenia=read(path.join(root,'country/slovenia/index.html'));
+const sloveniaSection=slovenia.match(/<section class="guide-section" id="regions">([\s\S]*?)<\/section>/)?.[1];
+assert(sloveniaSection&&((sloveniaSection.match(/<tr>/g)||[]).length===13),'Slovenia four-place table has twelve months');
+assert(slovenia.includes('id="cities"')&&slovenia.includes('Slovenia map with cities rated for the chosen month'),'Slovenia uses the shared city map');
+assert(sloveniaSection.includes('score above uses Ljubljana only')&&sloveniaSection.includes('high mountain weather'),'Slovenia score and station limits');
+for(const station of sloveniaSource)assert(sloveniaSection.includes(station.name)&&sloveniaSection.includes(station.source.url),'Slovenia station visible: '+station.station);
+assert(!slovenia.includes('The quietest, cheapest stretch of the year.')&&!/[✦✿☀🌷]/u.test(slovenia),'Slovenia has no unsupported price claim or pictographs');
+assert(read(path.join(root,'sitemap.xml')).includes('<loc>https://gowhereandwhen.com/country/slovenia/</loc><lastmod>2026-11-29</lastmod>'),'Slovenia sitemap lastmod');
 const polandSource=require('../climate/poland-imgw.json'),polandData=sourceData.find(r=>r.iso===616);
 assert.equal(polandData.slug,'poland','Poland guide remains linked from the shared map');
 for(const key of ['hi','lo','pr'])assert.deepEqual(polandData[key],polandSource[0][key],`Poland Warsaw ${key} matches official source`);

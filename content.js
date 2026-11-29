@@ -6,6 +6,30 @@
    ========================================================================= */
 const CONTENT = [
 
+  { slug: 'slovenia', iso: 705, name: 'Slovenia',
+    hub: { city: 'Ljubljana', lat: 46.0655, lng: 14.5124, zoom: 11, iata: 'LJU' },
+    title: 'Best Time to Visit Slovenia: Weather by Place and Month',
+    desc: 'Compare 1991–2020 monthly weather in Ljubljana, near Lake Bled, on the Piran coast and in Bovec.',
+    heroLead: '<strong>May to June</strong> suits city and lake walks. <strong>July and August</strong> are warmer on the coast. Bovec gets much more autumn rain.',
+    intro: [
+      'Ljubljana, the coast, Lake Bled and the Soča Valley have different weather. Pick a place before a month.',
+      'The score above uses Ljubljana only. It does not rate mountain trails, snow or sea conditions.',
+    ],
+    regions: [
+      { icon: 'landmark', h: 'Ljubljana', p: 'May and June bring warmer days for the castle and riverside walks.' },
+      { icon: 'waves', h: 'Piran coast', p: 'July and August are warmest. September stays mild but has more rain.' },
+      { icon: 'mountain', h: 'Lake Bled and Soča Valley', p: 'Lesce is cooler than Ljubljana. Bovec gets heavy autumn rain.' },
+    ],
+    bestFor: [],
+    whatsOn: [],
+    faq: [
+      { q: 'When is a good time to visit Slovenia?', a: 'Compare May and June for city and lake walks, or July and August for warmer coastal days.' },
+      { q: 'Is autumn wet in the Soča Valley?', a: 'Bovec averages 346 mm of rain in October and 384 mm in November.' },
+      { q: 'Is Lake Bled cooler than Ljubljana?', a: 'Nearby Lesce has lower average daytime highs in May through August.' },
+    ],
+    markers: [],
+  },
+
   { slug: 'qatar', iso: 634, name: 'Qatar',
     hub: { city: 'Doha', lat: 25.2854, lng: 51.5310, zoom: 11, iata: 'DOH' },
     title: 'Best Time to Visit Qatar: Doha Weather by Month',

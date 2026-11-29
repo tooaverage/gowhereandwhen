@@ -1,0 +1,14 @@
+const stations=require('../climate/slovenia-arso.json');
+const months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const esc=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+
+module.exports=function sloveniaRegions(){
+ if(stations.map(s=>s.station).join(',')!=='Ljubljana Bežigrad,Lesce letališče,Letališče Portorož,Bovec')throw Error('Slovenia station set changed');
+ for(const station of stations){
+  if(station.iso!==705||station.source?.period!=='1991-2020'||!station.source.url||!Number.isFinite(station.lat)||!Number.isFinite(station.lng))throw Error('Slovenia station metadata missing');
+  for(const key of ['hi','lo','pr'])if(station[key]?.length!==12||!station[key].every(Number.isFinite))throw Error('Slovenia months missing: '+station.station+' '+key);
+  for(let m=0;m<12;m++)if(station.hi[m]<station.lo[m]||station.hi[m]>45||station.lo[m]<-25||station.pr[m]<0||station.pr[m]>600)throw Error('Slovenia value implausible: '+station.station+' '+m);
+ }
+ const rows=months.map((month,m)=>`<tr><th scope="row">${month}</th>${stations.map(s=>`<td>${Math.round(s.hi[m])}°C<br><small>${Math.round(s.pr[m])} mm rain</small></td>`).join('')}</tr>`).join('');
+ return `<section class="guide-section" id="regions"><div class="wrap"><h2>Slovenia weather by place</h2><p>May and June suit city and lake walks. The Piran coast is warmer in summer. Bovec gets much more autumn rain.</p><p>The score above uses Ljubljana only. It does not rate high trails or sea conditions.</p><p id="slovenia-weather-caption"><strong>Average daytime high and monthly rain, 1991–2020</strong></p><p class="disc">Swipe the table sideways on a small screen.</p><div class="table-scroll"><table class="weather-table" aria-labelledby="slovenia-weather-caption"><thead><tr><th scope="col">Month</th>${stations.map(s=>`<th scope="col">${esc(s.name)}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table></div><details class="guide-sources"><summary>Sources and weather limits</summary><p>ARSO station averages, 1991–2020. Highs and lows are daily averages; rain is the average monthly total. Lesce is near Bled and Portorož is near Piran. Valley stations do not show high mountain weather, trail conditions or sea conditions. Past averages are not a forecast.</p><p>${stations.map(s=>`<a href="${esc(s.source.url)}">${esc(s.station)} weather</a>`).join(' · ')} · <a href="https://www.stat.si/StatWeb/en/news/Index/13509">Source: SURS, 2024 tourism arrivals</a> · <a href="https://www.slovenia.info/en/places-to-go/regions/alpine-slovenia/bled">Slovenia Tourism: Bled</a> · <a href="https://www.slovenia.info/en/places-to-go/regions/mediterranean-karst-slovenia/portoroz-piran">Piran coast</a> · <a href="https://www.slovenia.info/en/places-to-go/regions/alpine-slovenia/soca-valley">Soča Valley</a> · Checked November 2026</p></details></div></section>`;
+};

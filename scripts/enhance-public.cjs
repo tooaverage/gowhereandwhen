@@ -33,7 +33,7 @@ module.exports=function enhancePublic(root,out){
   return html;
  }
  const monthLinks=()=>`<nav class="month-links" aria-label="Travel guides by month">${months.map(m=>link('/when/'+m.toLowerCase()+'/',m)).join('')}</nav>`;
- const footer=()=>`<footer class="seo-footer"><p>${link('/','World map')} · ${link('/country/','All country guides')} · ${link('/methodology/','How our ratings work')}</p><p>Seasonal planning estimates, not a forecast. Compare the named city and region before choosing your travel dates.</p></footer>`;
+ const footer=()=>`<footer class="seo-footer"><p>${link('/','World map')} · ${link('/country/','All country guides')} · ${link('/methodology/','How our ratings work')}</p><p>Seasonal planning estimates, not a forecast. Compare the named city and region before choosing your travel dates.</p><p>Made by <a href="https://tooaveragetools.com/">Too Average Tools</a></p></footer>`;
  function shell(title,description,url,body,extra=[]){return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)} | GoWhereAndWhen</title><meta name="description" content="${esc(description)}"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="${origin+url}"><link rel="icon" href="/favicon.svg">${style+fontPreload}${schemas(extra)}</head><body class="directory-page"><header class="game-nav">${link('/','gowhereandwhen.com')}<nav aria-label="Main navigation">${link('/','World map')}${link('/country/','All guides')}</nav></header><main class="seo-content">${body}</main>${footer()}</body></html>`;}
  function save(url,html){const dest=path.join(out,url,'index.html');fs.mkdirSync(path.dirname(dest),{recursive:true});fs.writeFileSync(dest,html);}
  function directory(){return [...new Set(guides.map(r=>r.region))].map(region=>`<section class="destination-region"><h2>${esc(region)}</h2><ul class="destination-list">${guides.filter(r=>r.region===region).map(r=>`<li>${link('/country/'+r.slug+'/','Best time to visit '+r.name)}<span>Monthly weather for ${esc(r.city)}</span></li>`).join('')}</ul></section>`).join('');}
@@ -464,6 +464,7 @@ module.exports=function enhancePublic(root,out){
    html=html.replaceAll('May and September are the best all-round months to visit the USA, with mild weather across most regions.','Compare monthly weather in eight US cities. The best month depends on your region and plans.');
    html=html.replace(/"dateModified":"[^" ]+"/g,'"dateModified":"2026-10-01"');
   }
+  html=html.replace(/(<footer class="foot"><div class="wrap"><div class="cols">\s*<div>[\s\S]*?)<\/div>/,'$1<p class="muted">Made by <a href="https://tooaveragetools.com/">Too Average Tools</a></p></div>');
   fs.writeFileSync(file,html);
  }
  save('/country/',shell('Best Time to Visit by Country',`Compare ${guides.length} destination guides with monthly weather, regional seasons and activity advice. Find the right month for your next trip.`,'/country/',`<h1>Best time to visit, country by country</h1><p>Start with a destination, then compare the months. The weather figures refer to the city named in each guide; the regional and activity sections help you plan beyond it.</p><p>${link('/cheapest/','Cheapest countries to travel in 2026')}</p>${monthLinks()}${directory()}`));

@@ -47,6 +47,13 @@
         "url": "https://storage.dosm.gov.my/tourism/tourism_2024.pdf"
       },
       {
+        "iso": 616,
+        "name": "Poland",
+        "arrivals2024": 19723000,
+        "source": "UN Tourism Statistics Database (2025), processed by Our World in Data, retrieved 29 November 2026",
+        "url": "https://ourworldindata.org/grapher/international-tourist-trips"
+      },
+      {
         "iso": 704,
         "name": "Vietnam",
         "arrivals2024Approx": 17600000,
@@ -75,7 +82,7 @@
         "url": "https://www.qatartourism.com/en/news-and-media/press-releases/2024-year-of-milestones-for-qatar-tourism"
       }
     ],
-    "nextCandidateNote": "Dated national series support candidates after the original top ten, but definitions and missing countries prevent a verified full rank. Malaysia reports 25,016,698 tourist arrivals, Vietnam about 17.6 million international visitor arrivals, and Morocco about 17.4 million international tourists in 2024. Do not compare hotel nights or all border trips as if they were tourist arrivals."
+    "nextCandidateNote": "Dated national series support candidates after the original top ten, but definitions and missing countries prevent a verified full rank. Malaysia reports 25,016,698 tourist arrivals, Vietnam about 17.6 million international visitor arrivals, and Morocco about 17.4 million international tourists in 2024. Do not compare hotel nights or all border trips as if they were tourist arrivals. Poland has 19.723 million arrivals in the same UN Tourism series; it remains unranked against countries not yet checked."
   },
   "note": "Inventory only. Completion requires the source and editorial checks in CONTENT-FACTORY.md; multiple cities do not imply full national coverage.",
   "destinations": [
@@ -248,6 +255,19 @@
       "hasGuide": true,
       "cityCount": 1,
       "sourcedCityCount": 1,
+      "regionalPrototype": false,
+      "editorialStatus": "needs-review"
+    },
+    {
+      "iso": 616,
+      "name": "Poland",
+      "arrivalsRank": null,
+      "queueEvidence": "UN Tourism Statistics Database (2025), processed by Our World in Data, retrieved 29 November 2026",
+      "slug": "poland",
+      "region": "Europe",
+      "hasGuide": true,
+      "cityCount": 0,
+      "sourcedCityCount": 0,
       "regionalPrototype": false,
       "editorialStatus": "needs-review"
     },
@@ -839,18 +859,6 @@
       "region": "Asia",
       "hasGuide": true,
       "cityCount": 9,
-      "sourcedCityCount": 0,
-      "regionalPrototype": false,
-      "editorialStatus": "needs-review"
-    },
-    {
-      "iso": 616,
-      "name": "Poland",
-      "arrivalsRank": null,
-      "slug": "poland",
-      "region": "Europe",
-      "hasGuide": true,
-      "cityCount": 0,
       "sourcedCityCount": 0,
       "regionalPrototype": false,
       "editorialStatus": "needs-review"

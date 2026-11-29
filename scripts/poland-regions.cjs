@@ -1,0 +1,14 @@
+const cities=require('../climate/poland-imgw.json');
+const months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const esc=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+
+module.exports=function polandRegions(){
+ if(cities.map(city=>city.name).join(',')!=='Warsaw,Kraków,Kołobrzeg,Zakopane')throw Error('Poland comparison places changed');
+ for(const city of cities){
+  if(city.iso!==616||city.source?.period!=='1991-2020'||!city.source?.url||!Number.isFinite(city.lat)||!Number.isFinite(city.lng))throw Error('Poland station source missing: '+city.name);
+  for(const key of ['hi','lo','pr'])if(city[key]?.length!==12||!city[key].every(Number.isFinite))throw Error('Poland monthly data missing: '+city.name+' '+key);
+  for(let m=0;m<12;m++)if(city.hi[m]<city.lo[m]||city.hi[m]>45||city.lo[m]<-25||city.pr[m]<0||city.pr[m]>500)throw Error('Poland station data invalid: '+city.name+' '+m);
+ }
+ const rows=months.map((month,m)=>`<tr><th scope="row">${month}</th>${cities.map(city=>`<td>${Math.round(city.hi[m])}°C<br><small>${Math.round(city.pr[m])} mm rain</small></td>`).join('')}</tr>`).join('');
+ return `<section class="guide-section" id="regions"><div class="wrap"><h2>Poland weather by place</h2><p>Warsaw and Kraków warm up most in summer. Kołobrzeg stays cooler. Zakopane gets much more summer rain.</p><p>The score above uses Warsaw only. It does not rate the coast or mountains.</p><p id="poland-weather-caption"><strong>Average daytime high and monthly rain, 1991–2020</strong></p><p class="disc">Swipe the table sideways on a small screen.</p><div class="table-scroll"><table class="weather-table" aria-labelledby="poland-weather-caption"><thead><tr><th scope="col">Month</th>${cities.map(city=>`<th scope="col">${esc(city.name)}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table></div><p>These four stations miss the lake districts, other coastal towns and high Tatra trails. Past averages are not a forecast.</p><details class="guide-sources"><summary>Sources and weather limits</summary><p>IMGW-PIB 1991–2020 station averages. Highs and lows are daily averages; rain is the average monthly total. The fixed weather score uses Warsaw alone.</p><p><a href="${esc(cities[0].source.parameterUrls.hi)}">IMGW average highs</a> · <a href="${esc(cities[0].source.parameterUrls.lo)}">Average lows</a> · <a href="${esc(cities[0].source.parameterUrls.pr)}">Monthly rain</a> · <a href="https://www.poland.travel/en/poland-weather-everything-you-need-to-know-about-polish-climate/">Poland Travel: seasons</a> · <a href="https://www.poland.travel/en/zakopane-the-magic-of-winter/">Zakopane</a> · <a href="https://www.poland.travel/en/velo-baltica-bicycle-route/">Baltic coast</a> · Checked November 2026</p></details></div></section>`;
+};

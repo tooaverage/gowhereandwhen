@@ -1,0 +1,266 @@
+[
+  {
+    "name": "Warsaw",
+    "iso": 616,
+    "station": "WARSZAWA",
+    "stationCode": 12375,
+    "lat": 52.2297,
+    "lng": 21.0122,
+    "coordinateScope": "approximate city centre",
+    "source": {
+      "provider": "Polish Institute of Meteorology and Water Management (IMGW-PIB)",
+      "period": "1991-2020",
+      "units": {
+        "hi": "°C average daily high",
+        "lo": "°C average daily low",
+        "pr": "mm average monthly precipitation"
+      },
+      "url": "https://klimat.imgw.pl/pl/climate-normals",
+      "parameterUrls": {
+        "hi": "https://klimat.imgw.pl/pl/climate-normals/TMAX_AVE",
+        "lo": "https://klimat.imgw.pl/pl/climate-normals/TMIN_AVE",
+        "pr": "https://klimat.imgw.pl/pl/climate-normals/OPAD_SUMA"
+      }
+    },
+    "hi": [
+      1.0,
+      2.6,
+      7.4,
+      14.6,
+      19.8,
+      23.1,
+      25.2,
+      24.7,
+      19.1,
+      12.9,
+      6.5,
+      2.3
+    ],
+    "lo": [
+      -4.0,
+      -3.3,
+      -0.6,
+      4.0,
+      8.8,
+      12.4,
+      14.5,
+      13.8,
+      9.5,
+      5.0,
+      1.3,
+      -2.5
+    ],
+    "pr": [
+      31.0,
+      29.8,
+      29.0,
+      35.1,
+      55.5,
+      63.9,
+      82.2,
+      60.6,
+      50.4,
+      40.2,
+      36.0,
+      36.1
+    ]
+  },
+  {
+    "name": "Kraków",
+    "iso": 616,
+    "station": "KRAKÓW",
+    "stationCode": 12566,
+    "lat": 50.0647,
+    "lng": 19.945,
+    "coordinateScope": "approximate city centre",
+    "source": {
+      "provider": "Polish Institute of Meteorology and Water Management (IMGW-PIB)",
+      "period": "1991-2020",
+      "units": {
+        "hi": "°C average daily high",
+        "lo": "°C average daily low",
+        "pr": "mm average monthly precipitation"
+      },
+      "url": "https://klimat.imgw.pl/pl/climate-normals",
+      "parameterUrls": {
+        "hi": "https://klimat.imgw.pl/pl/climate-normals/TMAX_AVE",
+        "lo": "https://klimat.imgw.pl/pl/climate-normals/TMIN_AVE",
+        "pr": "https://klimat.imgw.pl/pl/climate-normals/OPAD_SUMA"
+      }
+    },
+    "hi": [
+      1.6,
+      3.7,
+      8.4,
+      15.1,
+      19.8,
+      23.2,
+      25.3,
+      25.0,
+      19.5,
+      14.0,
+      7.6,
+      2.7
+    ],
+    "lo": [
+      -4.7,
+      -3.7,
+      -0.8,
+      3.7,
+      8.5,
+      12.2,
+      13.8,
+      13.4,
+      9.2,
+      4.7,
+      0.6,
+      -3.4
+    ],
+    "pr": [
+      37.9,
+      32.3,
+      38.1,
+      46.4,
+      79.0,
+      77.0,
+      98.2,
+      72.5,
+      65.8,
+      51.2,
+      41.4,
+      33.4
+    ]
+  },
+  {
+    "name": "Kołobrzeg",
+    "iso": 616,
+    "station": "KOŁOBRZEG",
+    "stationCode": 12100,
+    "lat": 54.176,
+    "lng": 15.576,
+    "coordinateScope": "approximate city centre",
+    "source": {
+      "provider": "Polish Institute of Meteorology and Water Management (IMGW-PIB)",
+      "period": "1991-2020",
+      "units": {
+        "hi": "°C average daily high",
+        "lo": "°C average daily low",
+        "pr": "mm average monthly precipitation"
+      },
+      "url": "https://klimat.imgw.pl/pl/climate-normals",
+      "parameterUrls": {
+        "hi": "https://klimat.imgw.pl/pl/climate-normals/TMAX_AVE",
+        "lo": "https://klimat.imgw.pl/pl/climate-normals/TMIN_AVE",
+        "pr": "https://klimat.imgw.pl/pl/climate-normals/OPAD_SUMA"
+      }
+    },
+    "hi": [
+      2.9,
+      3.8,
+      6.8,
+      11.8,
+      15.9,
+      19.3,
+      21.7,
+      22.0,
+      18.1,
+      12.9,
+      7.5,
+      4.1
+    ],
+    "lo": [
+      -1.5,
+      -1.1,
+      0.7,
+      4.2,
+      8.1,
+      11.8,
+      14.2,
+      14.1,
+      10.8,
+      6.7,
+      3.0,
+      -0.2
+    ],
+    "pr": [
+      48.2,
+      40.5,
+      42.9,
+      34.0,
+      50.6,
+      70.4,
+      77.0,
+      89.9,
+      73.2,
+      64.9,
+      51.0,
+      55.0
+    ]
+  },
+  {
+    "name": "Zakopane",
+    "iso": 616,
+    "station": "ZAKOPANE",
+    "stationCode": 12625,
+    "lat": 49.299,
+    "lng": 19.949,
+    "coordinateScope": "approximate city centre",
+    "source": {
+      "provider": "Polish Institute of Meteorology and Water Management (IMGW-PIB)",
+      "period": "1991-2020",
+      "units": {
+        "hi": "°C average daily high",
+        "lo": "°C average daily low",
+        "pr": "mm average monthly precipitation"
+      },
+      "url": "https://klimat.imgw.pl/pl/climate-normals",
+      "parameterUrls": {
+        "hi": "https://klimat.imgw.pl/pl/climate-normals/TMAX_AVE",
+        "lo": "https://klimat.imgw.pl/pl/climate-normals/TMIN_AVE",
+        "pr": "https://klimat.imgw.pl/pl/climate-normals/OPAD_SUMA"
+      }
+    },
+    "hi": [
+      1.1,
+      2.0,
+      5.4,
+      11.3,
+      16.0,
+      19.5,
+      21.2,
+      21.3,
+      16.3,
+      11.8,
+      6.6,
+      1.8
+    ],
+    "lo": [
+      -7.0,
+      -6.3,
+      -3.5,
+      1.2,
+      5.7,
+      9.3,
+      10.8,
+      10.5,
+      6.5,
+      2.3,
+      -1.5,
+      -5.8
+    ],
+    "pr": [
+      46.6,
+      51.3,
+      61.4,
+      81.2,
+      141.5,
+      149.4,
+      191.6,
+      125.3,
+      111.0,
+      80.8,
+      59.7,
+      45.1
+    ]
+  }
+]

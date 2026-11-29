@@ -16,6 +16,19 @@ for(const url of urls)assert(linked.has(url),url+' orphaned');
 for(const dir of ['storybook','play','cartoon','bureau','prototypes','archive-v1','versions']){function walk(p){for(const d of fs.readdirSync(p,{withFileTypes:true})){const f=path.join(p,d.name);if(d.isDirectory())walk(f);else if(d.name.endsWith('.html'))assert(read(f).includes('noindex,follow'),f+' draft indexable');}}walk(path.join(root,dir));}
 assert(read(path.join(root,'404.html')).includes('noindex'));
 const sourceData=JSON.parse(read(path.resolve(__dirname,'../storybook/data.json'))),publicData=JSON.parse(read(path.join(root,'storybook/data.json')));
+const polandSource=require('../climate/poland-imgw.json'),polandData=sourceData.find(r=>r.iso===616);
+assert.equal(polandData.slug,'poland','Poland guide remains linked from the shared map');
+for(const key of ['hi','lo','pr'])assert.deepEqual(polandData[key],polandSource[0][key],`Poland Warsaw ${key} matches official source`);
+const poland=read(path.join(root,'country/poland/index.html'));
+const polandSection=poland.match(/<section class="guide-section" id="regions">([\s\S]*?)<\/section>/)?.[1];
+assert(polandSection&&((polandSection.match(/<tr>/g)||[]).length===13),'Poland has a twelve-month four-place comparison');
+assert(polandSection.includes('score above uses Warsaw only')&&polandSection.includes('miss the lake districts'),'Poland score and station limits');
+for(const city of polandSource){
+ assert(polandSection.includes(city.name)&&polandSection.includes(city.source.parameterUrls.hi),'Poland station and source visible: '+city.name);
+ for(const key of ['hi','lo','pr'])assert.equal(city[key].length,12,city.name+' '+key);
+}
+assert(!poland.includes('better rates than the summer peak')&&!/[✦✿☀🌷]/u.test(poland),'Poland unsupported price claim and pictographs removed');
+assert(read(path.join(root,'sitemap.xml')).includes('<loc>https://gowhereandwhen.com/country/poland/</loc><lastmod>2026-11-29</lastmod>'),'Poland sitemap lastmod');
 const morocco=read(path.join(root,'country/morocco/index.html'));
 const moroccoSection=morocco.match(/<section class="guide-section" id="regions">([\s\S]*?)<\/section>/)?.[1];
 const moroccoSource=require('../climate/morocco-wmo.json');

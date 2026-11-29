@@ -4,22 +4,34 @@
 <p>That covers a hostel bed, local food, local transport and a few sights. Flights are extra.</p>
 
 <h2>Cheapest countries ranked by daily budget</h2>
-<p>Ordered by the low end of each budget. Prices are in US dollars per person per day.</p>
-<div class="table-scroll"><table class="weather-table"><caption>Budget travel costs per person per day, checked November 2026</caption><thead><tr><th scope="col">Country</th><th scope="col">Daily budget</th><th scope="col">Dorm bed from</th><th scope="col">Own room per night</th><th scope="col">Good to know</th></tr></thead><tbody>
-<tr><th scope="row">1. Laos</th><td>$20 to $30</td><td>$8</td><td>$25 to $40</td><td>Ranked cheapest overall in several 2025 and 2026 lists.</td></tr>
-<tr><th scope="row">2. <a data-canonical-link href="/country/nepal/">Nepal</a></th><td>$20 to $40</td><td>$5</td><td>$20 to $25</td><td>Trekking permits, guides and flights cost extra.</td></tr>
-<tr><th scope="row">3. <a data-canonical-link href="/country/india/">India</a></th><td>$20 to $45</td><td>$7</td><td>$25 to $35</td><td>AC trains, drivers and nicer rooms raise the cost fast.</td></tr>
-<tr><th scope="row">4. <a data-canonical-link href="/country/cambodia/">Cambodia</a></th><td>$25 to $35</td><td>$6</td><td>$20 to $30</td><td>One index puts Siem Reap at $24 a day.</td></tr>
-<tr><th scope="row">5. <a data-canonical-link href="/country/vietnam/">Vietnam</a></th><td>$25 to $40</td><td>$7</td><td>$35 to $45</td><td>Hoi An topped a UK long-haul holiday price survey.</td></tr>
-<tr><th scope="row">6. <a data-canonical-link href="/country/sri-lanka/">Sri Lanka</a></th><td>$25 to $45</td><td>$8</td><td>$25 to $35</td><td>Mid-range travel costs $60 to $100 a day.</td></tr>
-<tr><th scope="row">7. Bolivia</th><td>$25 to $35</td><td>About $6</td><td>$15 to $20</td><td>Cheapest in South America. A set lunch costs $2 to $4.</td></tr>
-<tr><th scope="row">8. Nicaragua</th><td>$25 to $40</td><td>No figure</td><td>$15 to $40</td><td>Cheapest in Central America.</td></tr>
-<tr><th scope="row">9. Albania</th><td>About $27 to $40</td><td>About $9</td><td>About $40</td><td>A local restaurant meal costs about $5 to $8.</td></tr>
-<tr><th scope="row">10. <a data-canonical-link href="/country/thailand/">Thailand</a></th><td>$30 to $45</td><td>$14</td><td>$20 to $30</td><td>Dorms cost about twice as much as in Vietnam.</td></tr>
-<tr><th scope="row">11. Guatemala</th><td>$30 to $45</td><td>No figure</td><td>Not checked</td><td>Close behind Nicaragua in Central America.</td></tr>
-<tr><th scope="row">12. Georgia</th><td>$30 to $50</td><td>$10</td><td>Not checked</td><td>Cheapest country in two European rankings.</td></tr>
-<tr><th scope="row">13. <a data-canonical-link href="/country/indonesia/">Indonesia</a></th><td>$30 to $50</td><td>$10</td><td>Not checked</td><td>Bali costs more than the rest of the country.</td></tr>
-<tr><th scope="row">14. <a data-canonical-link href="/country/philippines/">Philippines</a></th><td>$30 to $50</td><td>$14</td><td>$25 to $35</td><td>Island tours and flights between islands add up.</td></tr>
+<p>Three ways to travel, per person per day in US dollars. Flights are extra.</p>
+<ul>
+<li><strong>Budget:</strong> hostel dorm, local food, buses and a few sights.</li>
+<li><strong>Midway:</strong> the same day with your own room and a rented scooter where common.</li>
+<li><strong>Bougie:</strong> the same day in a 4 or 5 star hotel.</li>
+</ul>
+<p>Each country also has a quieter pick: a less touristy place near the main hub.</p>
+<div id="cheap-controls" hidden>
+<p class="cc-label">Travel style</p><div class="cc-row" data-group="style"><button type="button" data-v="budget" aria-pressed="true">Budget</button><button type="button" data-v="mid" aria-pressed="false">Midway</button><button type="button" data-v="bougie" aria-pressed="false">Bougie</button></div>
+<p class="cc-label">Must have</p><div class="cc-row" data-group="filter"><button type="button" data-v="beach" aria-pressed="false">Beach</button><button type="button" data-v="scooter" aria-pressed="false">Scooter</button><button type="button" data-v="cafes" aria-pressed="false">Work cafés</button><button type="button" data-v="overland" aria-pressed="false">No flights needed</button></div>
+<p class="cc-label"><label for="cc-sort">Sort by</label></p><select id="cc-sort"><option value="price">Cheapest first</option><option value="name">A to Z</option><option value="region">Region</option></select>
+<p class="cc-count" aria-live="polite"></p>
+</div>
+<div class="table-scroll"><table class="weather-table cheap-table"><caption>Daily cost by travel style, checked November 2026</caption><thead><tr><th scope="col">Country</th><th scope="col" class="t-budget">Budget</th><th scope="col" class="t-mid">Midway</th><th scope="col" class="t-bougie">Bougie</th><th scope="col">Own room per night</th><th scope="col">Scooter per day</th><th scope="col">Good for</th><th scope="col">Quieter pick</th></tr></thead><tbody>
+<tr data-name="Laos" data-region="Asia" data-budget="20" data-mid="40" data-bougie="100" data-tags="scooter overland"><th scope="row">Laos<small>Ranked cheapest overall in several 2025 and 2026 lists.</small></th><td class="t-budget">$20 to $30</td><td class="t-mid">$40 to $70</td><td class="t-bougie">$100 to $175</td><td>$25 to $40</td><td>$5 to $10</td><td>Scooter, No flights needed</td><td>Nong Khiaw</td></tr>
+<tr data-name="Nepal" data-region="Asia" data-budget="20" data-mid="40" data-bougie="100" data-tags="scooter cafes overland"><th scope="row"><a data-canonical-link href="/country/nepal/">Nepal</a><small>Trekking permits, guides and flights cost extra.</small></th><td class="t-budget">$20 to $40</td><td class="t-mid">$40 to $70</td><td class="t-bougie">$100 to $135</td><td>$20 to $25</td><td>$5 to $10</td><td>Scooter, Work cafés, No flights needed</td><td>Bandipur</td></tr>
+<tr data-name="India" data-region="Asia" data-budget="20" data-mid="40" data-bougie="155" data-tags="beach scooter cafes overland"><th scope="row"><a data-canonical-link href="/country/india/">India</a><small>AC trains, drivers and nicer rooms raise the cost fast.</small></th><td class="t-budget">$20 to $45</td><td class="t-mid">$40 to $75</td><td class="t-bougie">$155 to $205</td><td>$25 to $35</td><td>$4 to $5</td><td>Beach, Scooter, Work cafés, No flights needed</td><td>Gokarna</td></tr>
+<tr data-name="Cambodia" data-region="Asia" data-budget="25" data-mid="40" data-bougie="75" data-tags="beach overland"><th scope="row"><a data-canonical-link href="/country/cambodia/">Cambodia</a><small>One index puts Siem Reap at $24 a day.</small></th><td class="t-budget">$25 to $35</td><td class="t-mid">$40 to $55</td><td class="t-bougie">$75 to $110</td><td>$20 to $30</td><td>Rules unclear</td><td>Beach, No flights needed</td><td>Kampot</td></tr>
+<tr data-name="Vietnam" data-region="Asia" data-budget="25" data-mid="60" data-bougie="115" data-tags="beach scooter cafes overland"><th scope="row"><a data-canonical-link href="/country/vietnam/">Vietnam</a><small>Hoi An topped a UK long-haul holiday price survey.</small></th><td class="t-budget">$25 to $40</td><td class="t-mid">$60 to $85</td><td class="t-bougie">$115 to $140</td><td>$35 to $45</td><td>$7 to $10</td><td>Beach, Scooter, Work cafés, No flights needed</td><td>Cao Bang</td></tr>
+<tr data-name="Sri Lanka" data-region="Asia" data-budget="25" data-mid="50" data-bougie="70" data-tags="beach scooter cafes overland"><th scope="row"><a data-canonical-link href="/country/sri-lanka/">Sri Lanka</a><small>Mid-range travel costs $60 to $100 a day.</small></th><td class="t-budget">$25 to $45</td><td class="t-mid">$50 to $85</td><td class="t-bougie">$70 to $105</td><td>$25 to $35</td><td>$5 to $10</td><td>Beach, Scooter, Work cafés, No flights needed</td><td>Haputale</td></tr>
+<tr data-name="Bolivia" data-region="Latin America" data-budget="25" data-mid="30" data-bougie="85" data-tags="overland"><th scope="row">Bolivia<small>Cheapest in South America. A set lunch costs $2 to $4.</small></th><td class="t-budget">$25 to $35</td><td class="t-mid">$30 to $50</td><td class="t-bougie">$85 to $130</td><td>$15 to $20</td><td>Not common</td><td>No flights needed</td><td>Samaipata</td></tr>
+<tr data-name="Nicaragua" data-region="Latin America" data-budget="25" data-mid="50" data-bougie="80" data-tags="beach scooter overland"><th scope="row">Nicaragua<small>Cheapest in Central America.</small></th><td class="t-budget">$25 to $40</td><td class="t-mid">$50 to $90</td><td class="t-bougie">$80 to $125</td><td>$15 to $40</td><td>$14 to $22</td><td>Beach, Scooter, No flights needed</td><td>León</td></tr>
+<tr data-name="Albania" data-region="Europe" data-budget="27" data-mid="80" data-bougie="80" data-tags="beach scooter cafes overland"><th scope="row">Albania<small>A local restaurant meal costs about $5 to $8.</small></th><td class="t-budget">$27 to $40</td><td class="t-mid">$80 to $100</td><td class="t-bougie">$80 to $125</td><td>About $40</td><td>$22 to $27</td><td>Beach, Scooter, Work cafés, No flights needed</td><td>Palasë and Drymades</td></tr>
+<tr data-name="Thailand" data-region="Asia" data-budget="30" data-mid="40" data-bougie="215" data-tags="beach scooter cafes overland"><th scope="row"><a data-canonical-link href="/country/thailand/">Thailand</a><small>Dorms cost about twice as much as in Vietnam.</small></th><td class="t-budget">$30 to $45</td><td class="t-mid">$40 to $70</td><td class="t-bougie">$215 to $275</td><td>$20 to $30</td><td>$4 to $8</td><td>Beach, Scooter, Work cafés, No flights needed</td><td>Nan</td></tr>
+<tr data-name="Guatemala" data-region="Latin America" data-budget="30" data-mid="45" data-bougie="80" data-tags="cafes overland"><th scope="row">Guatemala<small>Close behind Nicaragua in Central America.</small></th><td class="t-budget">$30 to $45</td><td class="t-mid">$45 to $70</td><td class="t-bougie">$80 to $140</td><td>$25 to $35</td><td>About $53</td><td>Work cafés, No flights needed</td><td>Xela</td></tr>
+<tr data-name="Georgia" data-region="Europe" data-budget="30" data-mid="50" data-bougie="95" data-tags="beach cafes overland"><th scope="row">Georgia<small>Cheapest country in two European rankings.</small></th><td class="t-budget">$30 to $50</td><td class="t-mid">$50 to $75</td><td class="t-bougie">$95 to $140</td><td>$30 to $35</td><td>Not common</td><td>Beach, Work cafés, No flights needed</td><td>Kutaisi</td></tr>
+<tr data-name="Indonesia" data-region="Asia" data-budget="30" data-mid="50" data-bougie="100" data-tags="beach scooter cafes overland"><th scope="row"><a data-canonical-link href="/country/indonesia/">Indonesia</a><small>Bali costs more than the rest of the country.</small></th><td class="t-budget">$30 to $50</td><td class="t-mid">$50 to $80</td><td class="t-bougie">$100 to $150</td><td>$25 to $30</td><td>$4 to $9</td><td>Beach, Scooter, Work cafés, No flights needed</td><td>Sidemen, Bali</td></tr>
+<tr data-name="Philippines" data-region="Asia" data-budget="30" data-mid="50" data-bougie="235" data-tags="beach scooter"><th scope="row"><a data-canonical-link href="/country/philippines/">Philippines</a><small>Island tours and flights between islands add up.</small></th><td class="t-budget">$30 to $50</td><td class="t-mid">$50 to $85</td><td class="t-bougie">$235 to $300</td><td>$25 to $35</td><td>$6 to $10</td><td>Beach, Scooter</td><td>Port Barton</td></tr>
 </tbody></table></div>
 
 <h2>Cheapest countries with your own room</h2>
@@ -97,7 +109,7 @@
 <p>No. They cover costs on the ground: bed, food, local transport and a few sights.</p>
 
 <details><summary>Sources and method</summary>
-<p>Daily budgets and dorm prices come from Backpacking Is Life. Bolivia, Nicaragua and Guatemala come from LatAm Travellers. Albania comes from Art of the Travel and Besttravelscout, converted from euros at about $1.08. Food and the $4 to $8 dorm range come from Hostelz. The $15 Laos figure comes from Kiplinger, HelloSafe and Visual Capitalist. Beach months for Albania, Georgia and Nicaragua come from the beach-weather sources below. Own-room prices come from a Booking.com search on 28 November 2026 for 15 to 17 January 2027, in Luang Prabang, Kathmandu, Jaipur, Siem Reap, Hanoi, Ella, La Paz, Granada (Nicaragua), Tirana, Chiang Mai and El Nido. These are published estimates and one-date prices, not official price data.</p>
+<p>Daily budgets and dorm prices come from Backpacking Is Life. Bolivia, Nicaragua and Guatemala come from LatAm Travellers. Albania comes from Art of the Travel and Besttravelscout, converted from euros at about $1.08. Food and the $4 to $8 dorm range come from Hostelz. The $15 Laos figure comes from Kiplinger, HelloSafe and Visual Capitalist. Beach months for Albania, Georgia and Nicaragua come from the beach-weather sources below. Own-room prices come from a Booking.com search on 28 November 2026 for 15 to 17 January 2027, in Luang Prabang, Kathmandu, Jaipur, Siem Reap, Hanoi, Ella, La Paz, Granada (Nicaragua), Tirana, Chiang Mai and El Nido. Midway adds an own room and a scooter to the budget day, minus the dorm bed. Bougie swaps the dorm for a 4 or 5 star hotel, from the same Booking.com search. Scooter prices, work-café, transport and quieter picks come from travel guides and rental sites. These are published estimates and one-date prices, not official price data.</p>
 <ul>
 <li><a href="https://backpackingislife.com/backpacker-cost-index/">Backpacking Is Life, Backpacker Cost Index 2026</a></li>
 <li><a href="https://www.hostelz.com/backpacker-budget/cheap-places-to-travel">Hostelz, Cheap places to travel for backpackers in 2026</a></li>
@@ -113,6 +125,35 @@
 <li><a href="https://www.lonelyplanet.com/articles/best-time-to-visit-albania">Lonely Planet, Best time to visit Albania</a></li>
 <li><a href="https://madloba.info/en/faq/weather-and-seasons/best-time-to-visit-batumi/">Madloba, Best time to visit Batumi</a></li>
 <li><a href="https://weather2travel.com/nicaragua/san-juan-del-sur/april/">Weather2Travel, San Juan del Sur weather by month</a></li>
+<li><a href="https://www.localvietnam.com/blog/driving-renting-motorbike-hanoi/">Local Vietnam, Renting a motorbike in Hanoi</a></li>
+<li><a href="https://www.tielandtothailand.com/how-to-rent-a-motorbike-in-thailand/">Tieland to Thailand, Renting a motorbike</a></li>
+<li><a href="https://www.riderly.com/rental-locations/albania/">Riderly, Scooter rental prices</a></li>
+<li><a href="https://www.livinginguatemala.com/guides/renting-a-motorcycle-or-scooter-in-guatemala/">Living in Guatemala, Renting a scooter</a></li>
+<li><a href="https://www.southeastasiabackpacker.com/destinations/philippines/port-barton/">South East Asia Backpacker, Port Barton</a></li>
+<li><a href="https://www.indietraveller.co/kampot-travel-guide">Indie Traveller, Kampot</a></li>
+<li><a href="https://www.wander-lush.org/kutaisi-in-winter/">Wander-Lush, Kutaisi</a></li>
+<li><a href="https://www.bucketlistly.blog/posts/nan-things-to-do-backpacking-itinerary">Bucketlistly, Nan</a></li>
 <li><a href="https://www.postoffice.co.uk/travel-money/guides/long-haul-report">Post Office Travel Money, Long Haul Holiday Report 2025</a></li>
 </ul>
 </details>
+
+<style>
+#cheap-controls .cc-label{margin:16px 0 8px;font-weight:800}
+#cheap-controls .cc-row{display:flex;flex-wrap:wrap;gap:10px}
+#cheap-controls button,#cheap-controls select{padding:10px 15px;border:1px solid #b9cec1;border-radius:8px;background:#fff;font:inherit;font-weight:800;min-height:44px;color:inherit;cursor:pointer}
+#cheap-controls button[aria-pressed="true"]{background:#e3efdf;border-color:#2f6b4f;box-shadow:inset 0 0 0 1px #2f6b4f}
+#cheap-controls .cc-count{margin:16px 0 0}
+.cheap-table th small{white-space:normal;max-width:260px;font-size:.875rem}
+.cheap-table[data-style] .t-budget,.cheap-table[data-style] .t-mid,.cheap-table[data-style] .t-bougie{display:none}
+.cheap-table[data-style="budget"] .t-budget,.cheap-table[data-style="mid"] .t-mid,.cheap-table[data-style="bougie"] .t-bougie{display:table-cell}
+</style>
+<script>
+(()=>{const c=document.getElementById('cheap-controls'),t=document.querySelector('.cheap-table');if(!c||!t)return;c.hidden=false;
+const body=t.tBodies[0],rows=[...body.rows],sort=document.getElementById('cc-sort'),count=c.querySelector('.cc-count');let style='budget';const on=new Set();
+function draw(){t.dataset.style=style;const k=sort.value;rows.sort((a,b)=>k==='name'?a.dataset.name.localeCompare(b.dataset.name):k==='region'?a.dataset.region.localeCompare(b.dataset.region)||a.dataset[style]-b.dataset[style]:a.dataset[style]-b.dataset[style]);
+let n=0;for(const r of rows){const tags=r.dataset.tags.split(' ');const show=[...on].every(f=>tags.includes(f));r.hidden=!show;if(show)n++;body.append(r);}count.textContent=n+' of '+rows.length+' countries shown';}
+c.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const g=b.parentElement.dataset.group;
+if(g==='style'){style=b.dataset.v;for(const x of b.parentElement.children)x.setAttribute('aria-pressed',x===b);}
+else{const v=b.dataset.v,p=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',p);p?on.add(v):on.delete(v);}draw();});
+sort.addEventListener('change',draw);draw();})();
+</script>

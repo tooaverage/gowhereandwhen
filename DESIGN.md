@@ -57,3 +57,6 @@ At 320px, the brand and guide link collided in the shared header. Hide the dupli
 ### South Korea narrow map controls, 25 October 2026
 
 The map zoom buttons overlapped the hero action buttons on the South Korea guide at narrow widths. Keep those controls above the actions there, and leave room for a two-line country title at 320px. Its Places link must reveal the section heading below the sticky tabs. Check actual button and heading boxes at 320px, 390px and desktop; source assertions alone cannot verify spacing. This is a checked South Korea correction, not a claim that all guides pass.
+## 2026-12-03: Phone map controls
+
+On map-backed country heroes below 700px, keep zoom controls clear of the primary guide buttons at both 320px and 390px. The controls sit 200px above the hero bottom; keep the existing South Korea exception aligned. Check the rendered map after it loads, then verify neither control group overlaps at phone widths and desktop. This is a shared layout rule for map-backed heroes, not a change to the homepage or the Germany recommendation preview.

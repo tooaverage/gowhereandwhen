@@ -88,6 +88,20 @@ assert(qatar.includes('Doha weather by month')&&qatar.includes('Sources and weat
 assert(!qatar.includes('<h2>Best time to visit Qatar for</h2>'),'Qatar duplicate activity section removed');
 assert(!qatar.includes('The quietest, cheapest stretch of the year.')&&!/[✦✿☀🌷]/u.test(qatar),'Qatar unsupported price claim and pictographs');
 assert(read(path.join(root,'sitemap.xml')).includes('<loc>https://gowhereandwhen.com/country/qatar/</loc><lastmod>2026-11-28</lastmod>'),'Qatar sitemap lastmod');
+const bahamasData=sourceData.find(r=>r.iso===44),bahamasSource=require('../climate/bahamas-met.json');
+assert.equal(bahamasData.slug,'bahamas','Bahamas guide linked from map');
+for(const key of ['hi','lo','pr']){
+ assert.equal(bahamasSource[key].length,12,'Bahamas has twelve '+key+' values');
+ assert.deepEqual(bahamasData[key],bahamasSource[key],`Bahamas ${key} matches station source`);
+ const original=bahamasSource['original'+key[0].toUpperCase()+key.slice(1)];
+ assert.deepEqual(bahamasSource[key],original.map(v=>Number((key==='pr'?v*25.4:(v-32)*5/9).toFixed(1))),`Bahamas ${key} unit conversion`);
+}
+assert.deepEqual(bahamasData.storm.mo,[5,6,7,8,9,10],'Bahamas Atlantic hurricane season covers June through November');
+const bahamas=read(path.join(root,'country/bahamas/index.html'));
+assert(bahamas.includes('Nassau weather by month')&&bahamas.includes('Sources and weather limits')&&bahamas.includes(bahamasSource.url),'Bahamas source and station scope');
+assert(bahamas.includes('Other islands and sea conditions can differ.')&&bahamas.includes('June 1 to November 30'),'Bahamas weather and storm limits');
+assert(!bahamas.includes('The quietest, cheapest stretch of the year.')&&!/[✦✿☀🌷]/u.test(bahamas),'Bahamas unsupported price claim and pictographs');
+assert(read(path.join(root,'sitemap.xml')).includes('<loc>https://gowhereandwhen.com/country/bahamas/</loc><lastmod>2026-12-03</lastmod>'),'Bahamas sitemap lastmod');
 assert.deepEqual(publicData.map(({lead,...record})=>record),sourceData.map(({lead,...record})=>[36,704].includes(record.iso)?{...record,markers:[]}:record),'Weather data, scores, cities and map destinations preserved');
 const philippines=read(path.join(root,'country/philippines/index.html'));assert(philippines.includes('id="island-life"'));assert(philippines.includes('island-life.js'));assert(philippines.includes('data-booking-type="accommodation"'));
 const vietnam=read(path.join(root,'country/vietnam/index.html'));

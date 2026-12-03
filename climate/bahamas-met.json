@@ -1,0 +1,19 @@
+{
+  "iso": 44,
+  "station": "Lynden Pindling International Airport, New Providence",
+  "stationNumber": "78073",
+  "lat": 25.05,
+  "lng": -77.4667,
+  "provider": "Bahamas Department of Meteorology",
+  "period": "1991–2020",
+  "url": "https://met.gov.bs/wp-content/uploads/2022/05/78073-MEANS-EXTREME-TABLE-OF-ELEMENTS-1991-2020.pdf",
+  "method": "Mean daily maximum and minimum in °F converted to °C with (°F − 32) × 5/9; monthly rainfall in inches converted to mm with × 25.4. Rounded to one decimal. The source's extreme-temperature rows were not used.",
+  "originalUnits": { "hi": "°F", "lo": "°F", "pr": "inches" },
+  "units": { "hi": "°C", "lo": "°C", "pr": "mm" },
+  "originalHi": [78.9,79.9,80.9,83.7,86.4,89.2,90.9,91.0,89.9,87.0,82.9,80.3],
+  "originalLo": [64.8,65.3,66.4,69.8,72.3,75.6,77.0,77.0,76.4,74.5,70.1,67.2],
+  "originalPr": [1.76,1.90,2.13,2.91,5.48,8.66,6.23,8.31,7.70,5.93,3.41,1.70],
+  "hi": [26.1,26.6,27.2,28.7,30.2,31.8,32.7,32.8,32.2,30.6,28.3,26.8],
+  "lo": [18.2,18.5,19.1,21.0,22.4,24.2,25.0,25.0,24.7,23.6,21.2,19.6],
+  "pr": [44.7,48.3,54.1,73.9,139.2,220.0,158.2,211.1,195.6,150.6,86.6,43.2]
+}

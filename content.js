@@ -6,6 +6,30 @@
    ========================================================================= */
 const CONTENT = [
 
+  { slug: 'bahamas', iso: 44, name: 'Bahamas',
+    hub: { city: 'Nassau', lat: 25.0443, lng: -77.3504, zoom: 10, iata: 'NAS' },
+    title: 'Best Time to Visit the Bahamas: Nassau Weather by Month',
+    desc: 'Compare Nassau’s 1991–2020 monthly highs, lows and rain. See the wetter months and the Atlantic hurricane season.',
+    heroLead: '<strong>December to April</strong> is drier in Nassau. <strong>June to October</strong> is wetter and falls within hurricane season.',
+    intro: [
+      'The weather score uses Nassau Airport on New Providence. Other islands and sea conditions can differ.',
+      'For travel from June to November, check current forecasts and storm advice before booking or departing.',
+    ],
+    regions: [
+      { icon: 'landmark', h: 'Nassau and Paradise Island', p: 'Start here for city sights. Nassau Airport is the weather sample on this page.' },
+      { icon: 'waves', h: 'Grand Bahama', p: 'Choose this island for a separate beach base. Nassau rain totals do not describe it.' },
+      { icon: 'ship', h: 'The Exumas', p: 'Plan island trips around current boat and sea conditions, not the Nassau weather score.' },
+    ],
+    bestFor: [],
+    whatsOn: [],
+    faq: [
+      { q: 'When is Nassau drier?', a: 'December to April has lower average monthly rain than May to October at Nassau Airport.' },
+      { q: 'When is hurricane season in the Bahamas?', a: 'The Atlantic hurricane season runs from June 1 to November 30. Check current warnings for your island.' },
+      { q: 'Does Nassau weather describe the Exumas?', a: 'No. These averages come from one New Providence airport station, not the Exumas.' },
+    ],
+    markers: [],
+  },
+
   { slug: 'slovenia', iso: 705, name: 'Slovenia',
     hub: { city: 'Ljubljana', lat: 46.0655, lng: 14.5124, zoom: 11, iata: 'LJU' },
     title: 'Best Time to Visit Slovenia: Weather by Place and Month',

@@ -60,3 +60,5 @@ The map zoom buttons overlapped the hero action buttons on the South Korea guide
 ## 2026-12-03: Phone map controls
 
 On map-backed country heroes below 700px, keep zoom controls clear of the primary guide buttons at both 320px and 390px. The controls sit 200px above the hero bottom; keep the existing South Korea exception aligned. Check the rendered map after it loads, then verify neither control group overlaps at phone widths and desktop. This is a shared layout rule for map-backed heroes, not a change to the homepage or the Germany recommendation preview.
+
+The 3 December Lighthouse sweep also found Saudi Arabia's 40px city-map zoom buttons too small for touch. On that guide, use 48px buttons with 8px gaps, and raise the controls to 300px above the hero bottom below 700px so they clear the guide buttons. Check the actual rendered target boxes at 320px, 390px and desktop, then repeat the Lighthouse target-size audit before calling the issue fixed. This Saudi correction does not certify every guide's touch targets.

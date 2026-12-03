@@ -44,6 +44,8 @@
 .rating-caption{font-size:11px;font-weight:800;line-height:1.2;text-align:center;color:#f5faef;margin:0 0 5px}.weather-key{margin:5px 0 8px}
 #cities .cmap{display:block!important;width:100%;height:auto}.city-scene{display:none}
 .map-guide-hero .hero-scene{left:0!important}.map-guide-hero .hero-heading{pointer-events:none}.map-guide-hero .hero-heading a,.map-guide-hero .hero-actions{pointer-events:auto}
+.hero-scene[data-scene="saudi-arabia"] .map-mini-controls{gap:8px}.hero-scene[data-scene="saudi-arabia"] .map-mini-controls button{width:48px;min-height:48px}
+@media(max-width:699px){.map-guide-hero .hero-scene[data-scene="saudi-arabia"] .map-mini-controls{bottom:300px}}
 @media(max-width:699px){.map-label,.map-label.city{font-size:12px;padding:4px 6px;min-height:30px}.map-label .dot{width:21px;height:21px;font-size:9px}.map-guide-hero .hero-heading h1{font-size:3rem}.map-guide-hero .hero-scene .map-mini-controls{bottom:200px}}
 @media(max-width:480px){.game-nav .direction-link{display:none}.game-nav{gap:8px;padding-inline:14px}.game-nav nav{gap:6px}.brand{min-width:0;font-size:14px}.storybook-badge{font-size:9px}.brand-mark{width:29px;height:29px}}
 :root{--s-ideal:#40a773;--s-great:#a9dc67;--s-good:#f4d45d;--s-fair:#f0a45c;--s-avoid:#e77c75}

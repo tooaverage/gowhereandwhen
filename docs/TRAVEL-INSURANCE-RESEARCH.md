@@ -58,6 +58,18 @@ Allianz $0 deductible for 178 days: $722.42 (quoted).
 - **Advisories:** BCAA removes all medical cover for any "avoid" advisory on any stop, layovers included. Allianz, TuGo and CoverMe exclude only claims related to the advisory's reason.
 - **CoverMe:** pay 25% of costs if you don't call the assistance line first.
 
+## What claimants say (posts from 2025 on)
+
+Full list with links (41 items) was gathered in a private scratch file; summary here, no names.
+
+- No 2025+ post found from a Canadian claiming for medical care in the Philippines.
+- Genki: one Canadian's approved claim couldn't be paid out to a Canadian card via Revolut (Trustpilot, Sep 2026). Non-Canadian Southeast Asia claims mostly good.
+- SafetyWing: Thailand claims refused under the time-at-home rule, and for pre-existing conditions.
+- Manulife (Global Excel): denials after post-claim health-record checks, and a 9-month-open ER claim (Reddit, 2025).
+- TuGo: slow (2 to 6 months), some closed without reasons (Reddit, 2025).
+- BCAA and Blue Cross: some good outcomes, including an $80k medevac repaid in about 3 months (Trustpilot, Apr 2026).
+- Reddit can't be read directly (blocked), and the local scraper has no Reddit credentials. A full Southeast Asia pass needs either.
+
 ## Sources
 
 - Allianz [policy](https://www.magroup-online.com/B2C/CA/EN/A076PL-1023.pdf), [exclusions](https://www.magroup-online.com/B2C/CA/EN/A041ES-1123.pdf)

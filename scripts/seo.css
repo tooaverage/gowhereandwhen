@@ -43,3 +43,35 @@
 
 @media(max-width:699px){.greece-guide .hero-scene .map-mini-controls{bottom:190px}}
 @media(max-width:699px){.switzerland-guide .hero-heading h1.long-place{font-size:clamp(2rem,10vw,3rem)}}
+/* Travel insurance page, 6 December 2026 */
+.insurance-page .ins-lead{font-size:1.2rem;font-weight:700;max-width:60ch;margin:0 0 8px}
+.insurance-page .ins-meta{color:var(--muted);max-width:78ch;margin:8px 0 0}
+.insurance-page>p{max-width:78ch}
+.ins-answers{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:32px 0 48px}
+.ins-answers article,.ins-rules article{background:#fff;border:2px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 4px 0 #cbd8d3}
+.ins-answers h2{font-family:'Lilita One',sans-serif;font-weight:400;font-size:1.6rem;margin:4px 0 8px}
+.ins-answers p,.ins-rules p{margin:0}
+.ins-tag{display:inline-block;white-space:nowrap;font-size:.875rem;font-weight:800;color:var(--navy);background:#e0edf1;border-radius:999px;padding:4px 12px}
+.ins-bars{display:grid;gap:8px;margin:24px 0}
+.ins-bar{position:relative;display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:44px;padding:0 12px;border-radius:10px;background:var(--paper);overflow:hidden;isolation:isolate}
+.ins-bar::before{content:"";position:absolute;inset:0 auto 0 0;width:var(--w);background:#cfe3ea;z-index:-1;border-radius:10px}
+.ins-bar.is-best::before{background:#a9dc67}
+.ins-bar span{font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ins-bar b{white-space:nowrap;font-variant-numeric:tabular-nums}
+.ins-table td{font-variant-numeric:tabular-nums}
+.ins-table tr.is-best{background:#eef7e2}
+.ins-pill{display:inline-block;white-space:nowrap;font-size:.8125rem;font-weight:800;border-radius:999px;padding:3px 10px}
+.ins-pill.quoted{background:#dcefe2;color:#17603a}
+.ins-pill.est{background:#fbefc2;color:#6b4e0a}
+.ins-notes{max-width:78ch;padding-left:20px;margin:16px 0}
+.ins-notes li{margin:8px 0}
+.ins-shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px;margin:24px 0 48px}
+.ins-shots figure{margin:0}
+.ins-shots img{width:100%;height:auto;display:block;border:2px solid var(--line);border-radius:12px}
+.ins-shots figcaption{font-weight:700;margin-top:8px}
+.ins-rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:24px 0}
+.ins-rules h3{margin:0 0 8px;font-size:1.1rem}
+.ins-faq{max-width:78ch;padding:4px 0}
+.ins-faq summary{cursor:pointer;font-weight:800;min-height:44px;display:flex;align-items:center}
+.ins-faq p{margin:4px 0 12px}
+@media(max-width:699px){.ins-bar span{font-size:.9rem}.ins-answers h2{font-size:1.4rem}}

@@ -29,14 +29,6 @@ Sources:
 - https://developers.google.com/search/docs/crawling-indexing/canonicalization
 - https://developers.google.com/search/docs/essentials/spam-policies
 
-## 2026-12-07: December comparison hypothesis
-
-Search Console for the domain showed 11 clicks and about 12,000 impressions for 8 November to 5 December 2026. The existing `/when/december/` page had one impression and no clicks. This is a sparse baseline, not evidence of a ranking problem. It showed the same generic reference-city list as other month pages, with no quick cross-destination choice.
-
-Hypothesis: a short, sourced comparison of four different December trip climates on the existing page may make it more useful for searches about where to go in December. Change date: 7 December 2026. Affected URL: `/when/december/`. Review no earlier than 4 January 2027, using comparable completed 28-day Search Console periods. Compare queries, impressions, clicks and indexing; treat seasonality and low volume as confounders. Result: pending. No extra URL or claimed ranking gain.
-
-Google's current [people-first content guidance](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) and [AI content guidance](https://developers.google.com/search/docs/fundamentals/using-gen-ai-content/) support useful original comparisons over scaled filler. This is an editorial inference, not a Google promise.
-
 ## 2026-10-05: Mexico guide hypothesis
 
 Search Console access is verified. The site has little search traffic so far; private figures and page rows are in `../private-marketing/2026-10-05-mexico-pack.md`. Hypothesis: a sourced five-city month comparison on the existing Mexico guide may help readers choose between the highlands, Caribbean, Pacific coast and Baja. Change date: 5 October 2026. Review no earlier than 2 November, using completed 28-day periods and page/query evidence. Mark the result inconclusive if impressions remain sparse; do not infer causation from a small change. Google's current [helpful-content guidance](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) favours answers made for readers; its [Search Console comparison guidance](https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops) calls for comparable periods and seasonality checks. No separate Mexico URL was added.
@@ -54,3 +46,11 @@ Search Console web performance and page indexing were inspected; raw counts and 
 ## 2026-11-21: Malta hypothesis launched
 
 - The Malta guide is live at https://gowhereandwhen.com/country/malta/ . The 16 November question is now a launched hypothesis, with 21 November as its publication date and 19 December as the earliest 28-day review date. Search Console baseline was unavailable at launch; inspect completed page/query periods and indexing when access returns. Sparse evidence will remain inconclusive. The live sitemap lists the page, which does not prove indexing.
+
+## 2026-12-07: December comparison hypothesis
+
+Search Console for the domain showed 11 clicks and about 12,000 impressions for 8 November to 5 December 2026. The existing `/when/december/` page had one impression and no clicks. This is a sparse baseline, not evidence of a ranking problem. It showed the same generic reference-city list as other month pages, with no quick cross-destination choice.
+
+Hypothesis: a short, sourced comparison of four different December trip climates on the existing page may make it more useful for searches about where to go in December. Change date: 7 December 2026. Affected URL: `/when/december/`. Review no earlier than 4 January 2027, using comparable completed 28-day Search Console periods. Compare queries, impressions, clicks and indexing; treat seasonality and low volume as confounders. Result: pending. No extra URL or claimed ranking gain.
+
+Google's current [people-first content guidance](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) and [AI content guidance](https://developers.google.com/search/docs/fundamentals/using-gen-ai-content/) support useful original comparisons over scaled filler. This is an editorial inference, not a Google promise.

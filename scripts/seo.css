@@ -60,6 +60,7 @@
 .ins-bar b{white-space:nowrap;font-variant-numeric:tabular-nums}
 .ins-table td{font-variant-numeric:tabular-nums}
 .ins-table tr.is-best{background:#eef7e2}
+.ins-table .ins-total{font-weight:800}
 .ins-pill{display:inline-block;white-space:nowrap;font-size:.8125rem;font-weight:800;border-radius:999px;padding:3px 10px}
 .ins-pill.quoted{background:#dcefe2;color:#17603a}
 .ins-pill.est{background:#fbefc2;color:#6b4e0a}

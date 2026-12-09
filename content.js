@@ -30,6 +30,28 @@ const CONTENT = [
     markers: [],
   },
 
+  { slug: 'bosnia-and-herzegovina', iso: 70, name: 'Bosnia and Herzegovina',
+    hub: { city: 'Sarajevo', lat: 43.87, lng: 18.43, zoom: 11, iata: 'SJJ' },
+    title: 'Best Time to Visit Bosnia and Herzegovina: Sarajevo and Mostar Weather',
+    desc: 'Compare 1991–2020 monthly highs, lows and rain in Sarajevo and Mostar. See how summer heat and autumn rain differ.',
+    heroLead: '<strong>May and June</strong> bring milder days to Sarajevo and Mostar. <strong>July and August</strong> are hot in Mostar.',
+    intro: [
+      'Sarajevo and Mostar have different weather. Choose your city before your month.',
+      'The score above uses Sarajevo only. It cannot rate mountain weather, snow or river conditions.',
+    ],
+    regions: [
+      { icon: 'landmark', h: 'Sarajevo', p: 'May and June have milder days for city walks. Winters are cold.' },
+      { icon: 'landmark', h: 'Mostar', p: 'May is milder than July and August for the Old Bridge area.' },
+      { icon: 'mountain', h: 'Mountains and rivers', p: 'These two city stations cannot show trail, snow or river conditions.' },
+    ],
+    bestFor: [], whatsOn: [],
+    faq: [
+      { q: 'When is Mostar less hot?', a: 'May averages 25°C by day, compared with 32°C in July and 34°C in August.' },
+      { q: 'Is Sarajevo cooler than Mostar?', a: 'Yes. Sarajevo averages 28°C by day in July, while Mostar averages 32°C.' },
+      { q: 'When is Mostar wettest?', a: 'November has the highest average monthly precipitation, at 189 mm.' },
+    ], markers: [],
+  },
+
   { slug: 'slovenia', iso: 705, name: 'Slovenia',
     hub: { city: 'Ljubljana', lat: 46.0655, lng: 14.5124, zoom: 11, iata: 'LJU' },
     title: 'Best Time to Visit Slovenia: Weather by Place and Month',

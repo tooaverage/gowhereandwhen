@@ -10,6 +10,7 @@
 
 - [World map](https://gowhereandwhen.com/): pick a month, see where the weather is good across 202 countries.
 - [Best time to visit, by country](https://gowhereandwhen.com/country/): the full list of country guides.
+- [Best time to visit Bosnia and Herzegovina](https://gowhereandwhen.com/country/bosnia-and-herzegovina/): Compare monthly weather in Sarajevo and Mostar.
 - [Best time to visit Japan](https://gowhereandwhen.com/country/japan/): The best time to visit Japan is spring, late March to May for cherry blossom, and November for autumn colour.
 - [Best time to visit USA](https://gowhereandwhen.com/country/usa/): May and September are the best all-round months to visit the USA, with mild weather across most regions.
 - [Best time to visit Canada](https://gowhereandwhen.com/country/canada/): The best time to visit Canada is summer, June to August, for warm days and long light, with September and October a quieter, golden alternative.

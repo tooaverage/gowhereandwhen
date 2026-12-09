@@ -82,3 +82,4 @@
 .ins-switch a[aria-selected="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
 .ins-switch a:focus-visible{outline:3px solid #327da0;outline-offset:2px}
 .ins-panel[hidden]{display:none}
+@media (max-width:360px){.game-hero:has(.long-place) .hero-heading h1{font-size:2.3rem;overflow-wrap:anywhere}}

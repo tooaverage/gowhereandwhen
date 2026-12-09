@@ -372,6 +372,18 @@
       "editorialStatus": "needs-review"
     },
     {
+      "iso": 70,
+      "name": "Bosnia and Herzegovina",
+      "arrivalsRank": null,
+      "slug": "bosnia-and-herzegovina",
+      "region": "Europe",
+      "hasGuide": true,
+      "cityCount": 2,
+      "sourcedCityCount": 2,
+      "regionalPrototype": false,
+      "editorialStatus": "needs-review"
+    },
+    {
       "iso": 76,
       "name": "Brazil",
       "arrivalsRank": null,
@@ -1241,18 +1253,6 @@
       "arrivalsRank": null,
       "slug": null,
       "region": "Americas",
-      "hasGuide": false,
-      "cityCount": 0,
-      "sourcedCityCount": 0,
-      "regionalPrototype": false,
-      "editorialStatus": "needs-review"
-    },
-    {
-      "iso": 70,
-      "name": "Bosnia and Herzegovina",
-      "arrivalsRank": null,
-      "slug": null,
-      "region": "Europe",
       "hasGuide": false,
       "cityCount": 0,
       "sourcedCityCount": 0,

@@ -1,0 +1,12 @@
+const stations=require('../climate/bosnia-wmo.json');
+const months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+module.exports=function bosniaRegions(){
+ if(stations.map(s=>s.station).join(',')!=='Sarajevo,Mostar')throw Error('Bosnia station set changed');
+ for(const s of stations){
+  if(s.iso!==70||s.source.period!=='1991-2020'||!s.source.url||!Number.isFinite(s.lat)||!Number.isFinite(s.lng))throw Error('Bosnia station metadata');
+  for(const key of ['hi','lo','pr'])if(s[key].length!==12||!s[key].every(Number.isFinite))throw Error('Bosnia monthly values');
+  for(let m=0;m<12;m++)if(s.hi[m]<s.lo[m]||s.hi[m]>45||s.lo[m]<-25||s.pr[m]<0||s.pr[m]>600)throw Error('Bosnia implausible value');
+ }
+ const rows=months.map((month,m)=>`<tr><th scope="row">${month}</th>${stations.map(s=>`<td>${Math.round(s.hi[m])}°C<br><small>${Math.round(s.pr[m])} mm rain or snow</small></td>`).join('')}</tr>`).join('');
+ return `<section class="guide-section" id="regions"><div class="wrap"><h2>Sarajevo and Mostar weather by month</h2><p>Mostar is warmer all year. Its July and August highs average 32°C and 34°C. Sarajevo averages 28°C in both months.</p><p>The score above uses Sarajevo only. Two city stations cannot describe mountain snow, trails or river conditions.</p><p id="bosnia-weather-caption"><strong>Average daytime high and monthly precipitation, 1991–2020</strong></p><p class="disc">Swipe the table sideways on a small screen.</p><div class="table-scroll"><table class="weather-table" aria-labelledby="bosnia-weather-caption"><thead><tr><th scope="col">Month</th>${stations.map(s=>`<th scope="col">${s.name}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table></div><details class="guide-sources"><summary>Sources and weather limits</summary><p>WMO World Weather Information Service records from the Federal Hydrometeorological Service, 1991–2020. Highs and lows are daily averages. Monthly precipitation includes rain and snow. These are city stations, not forecasts. The Sarajevo weather score uses these monthly inputs, but does not rate snow or current conditions.</p><p><a href="${stations[0].source.url}">Sarajevo weather data</a> · <a href="${stations[1].source.url}">Mostar weather data</a> · <a href="https://worldweather.wmo.int/en/dataguide.html">WMO data guide</a> · <a href="https://www.visitsarajevo.ba/">Visit Sarajevo</a> · <a href="https://whc.unesco.org/en/list/946/">UNESCO: Mostar Old Bridge</a> · Checked December 2026</p></details></div></section>`;
+};

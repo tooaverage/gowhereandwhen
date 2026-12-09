@@ -19,6 +19,12 @@
    list on each route). Nights are typical, not prescriptive.
    ========================================================================= */
 const PLACES = {
+  // Sarajevo and Mostar: FHMZ observations distributed by WMO, 1991–2020.
+  70: { cities: [
+    { name: 'Sarajevo', lat: 43.87, lng: 18.43, area: 'Sarajevo basin', hub: true, hi: [4.1,6.6,11.5,16.5,21.4,25.4,27.8,28.3,22.5,17.3,10.6,4.3], lo: [-2.9,-1.9,1.4,5.1,9,12.6,14.2,14.3,10.4,6.5,2.8,-1.7], pr: [68.3,67.3,66.7,78.1,88.7,87.8,75.1,62.9,89.3,91.4,84.9,89], source: { provider: 'FHMZ via WMO', period: '1991–2020', url: 'https://worldweather.wmo.int/en/json/13_en.json' } },
+    { name: 'Mostar', lat: 43.33, lng: 17.8, area: 'Herzegovina', hi: [9.3,11.6,15.8,20.1,25.1,29.8,32,33.5,27.2,21.5,15.1,10.1], lo: [2.7,3.4,6.2,9.3,13.5,17.4,20,20.3,15.8,11.7,7.5,3.9], pr: [142.3,125.3,118.8,122.8,92.6,70.6,55.9,58.1,137.2,151,188.8,181.4], source: { provider: 'FHMZ via WMO', period: '1991–2020', url: 'https://worldweather.wmo.int/en/json/14_en.json' } },
+  ] },
+
   // Slovenia: ARSO station normals for the capital, lake area, coast and Soča Valley.
   705: {
     cities: [

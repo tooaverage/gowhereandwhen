@@ -16,6 +16,23 @@ for(const url of urls)assert(linked.has(url),url+' orphaned');
 for(const dir of ['storybook','play','cartoon','bureau','prototypes','archive-v1','versions']){function walk(p){for(const d of fs.readdirSync(p,{withFileTypes:true})){const f=path.join(p,d.name);if(d.isDirectory())walk(f);else if(d.name.endsWith('.html'))assert(read(f).includes('noindex,follow'),f+' draft indexable');}}walk(path.join(root,dir));}
 assert(read(path.join(root,'404.html')).includes('noindex'));
 const sourceData=JSON.parse(read(path.resolve(__dirname,'../storybook/data.json'))),publicData=JSON.parse(read(path.join(root,'storybook/data.json')));
+const bosniaSource=require('../climate/bosnia-wmo.json'),bosniaData=sourceData.find(r=>r.iso===70);
+assert.equal(bosniaData.slug,'bosnia-and-herzegovina');
+assert.equal(bosniaData.cities.length,2);
+for(const key of ['hi','lo','pr'])assert.deepEqual(bosniaData[key],bosniaSource[0][key],`Bosnia Sarajevo ${key} matches WMO`);
+for(let i=0;i<2;i++){
+ const city=bosniaData.cities[i],station=bosniaSource[i];
+ assert.equal(city.source.url,station.source.url);
+ for(const key of ['hi','lo','pr'])assert.deepEqual(city[key],station[key],`Bosnia ${station.name} ${key} matches WMO`);
+}
+const bosnia=read(path.join(root,'country/bosnia-and-herzegovina/index.html'));
+const bosniaSection=bosnia.match(/<section class="guide-section" id="regions">([\s\S]*?)<\/section>/)?.[1];
+assert(bosniaSection&&((bosniaSection.match(/<tr>/g)||[]).length===13),'Bosnia comparison has twelve months');
+assert(bosnia.includes('id="cities"')&&bosnia.includes('Bosnia and Herzegovina map with cities rated for the chosen month'));
+assert(bosniaSection.includes('score above uses Sarajevo only')&&bosniaSection.includes('mountain snow'));
+for(const station of bosniaSource)assert(bosniaSection.includes(station.name)&&bosniaSection.includes(station.source.url));
+assert(!/[✦✿☀🌷]/u.test(bosnia),'Bosnia has no pictographs');
+assert(read(path.join(root,'sitemap.xml')).includes('<loc>https://gowhereandwhen.com/country/bosnia-and-herzegovina/</loc><lastmod>2026-12-09</lastmod>'));
 const sloveniaSource=require('../climate/slovenia-arso.json'),sloveniaData=sourceData.find(r=>r.iso===705);
 assert.equal(sloveniaData.slug,'slovenia','Slovenia guide must be linked from the shared map');
 assert.equal(sloveniaData.cities.length,4,'Slovenia has four sourced city-map places');

@@ -153,7 +153,7 @@ function citySection(c, rec, D) {
       document.querySelectorAll('#cities .hgrid [data-m]').forEach(function(el){el.classList.toggle('on',+el.dataset.m===m);});
       var rows=cities.map(function(g,i){return {n:names[i],s:+g.dataset.ss.split(',')[m],k:g.dataset.ks.split(',')[m]};}).sort(function(a,b){return b.s-a.s;});
       document.getElementById('cm-title').textContent=MONF[m];
-      document.getElementById('cm-note').textContent=rows[0].n+' rates highest at '+rows[0].s+(rows[rows.length-1].s<rows[0].s?', '+rows[rows.length-1].n+' lowest at '+rows[rows.length-1].s+'.':'.');
+      document.getElementById('cm-note').textContent=rows[0].s===rows[rows.length-1].s?'All '+rows.length+' places rate '+rows[0].s+' for outdoor weather in '+MONF[m]+'.':rows[0].n+' rates highest at '+rows[0].s+', '+rows[rows.length-1].n+' lowest at '+rows[rows.length-1].s+'.';
       document.getElementById('cm-list').innerHTML=rows.map(function(r){return '<div class="r"><span class="badge badge--'+r.k+'">'+r.s+'</span><span>'+r.n+'</span></div>';}).join('');
     }
     pick.addEventListener('click',function(e){var b=e.target.closest('button');if(b)set(+b.dataset.m);});

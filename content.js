@@ -6,6 +6,28 @@
    ========================================================================= */
 const CONTENT = [
 
+  { slug: 'cyprus', iso: 196, name: 'Cyprus',
+    hub: { city: 'Nicosia', lat: 35.1408, lng: 33.3967, zoom: 10, iata: 'LCA' },
+    title: 'Best Time to Visit Cyprus: Nicosia, Larnaka and Pafos Weather',
+    desc: 'Compare 1991–2020 monthly highs, lows and rain for inland Nicosia and the Larnaka and Pafos coasts.',
+    heroLead: '<strong>April and May</strong> bring milder days across these three places. <strong>July and August</strong> are much hotter inland.',
+    intro: [
+      'Choose a coast or the inland plain before you choose a month.',
+      'The score above uses Nicosia. It cannot rate Troodos trails, snow or sea conditions.',
+    ],
+    regions: [
+      { icon: 'landmark', h: 'Nicosia', p: 'April and May are milder for city walks. July and August average near 38°C by day.' },
+      { icon: 'waves', h: 'Larnaka and Pafos', p: 'The coast is cooler than Nicosia in summer. Winter brings more rain.' },
+      { icon: 'mountain', h: 'Troodos Mountains', p: 'Mountain weather differs. Check local conditions before a walk or ski trip.' },
+    ],
+    bestFor: [], whatsOn: [],
+    faq: [
+      { q: 'When is Cyprus less hot?', a: 'April and May are milder at all three stations than July and August.' },
+      { q: 'Is Nicosia hotter than Pafos in summer?', a: 'Yes. July highs average 38°C at Athalassa near Nicosia and 30°C at Pafos Airport.' },
+      { q: 'When does the Pafos coast get more rain?', a: 'December and January have the highest monthly rain totals at Pafos Airport.' },
+    ], markers: [],
+  },
+
   { slug: 'bahamas', iso: 44, name: 'Bahamas',
     hub: { city: 'Nassau', lat: 25.0443, lng: -77.3504, zoom: 10, iata: 'NAS' },
     title: 'Best Time to Visit the Bahamas: Nassau Weather by Month',

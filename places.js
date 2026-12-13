@@ -19,6 +19,12 @@
    list on each route). Nights are typical, not prescriptive.
    ========================================================================= */
 const PLACES = {
+  // Cyprus Department of Meteorology / WMO 1991–2020 stations, via NOAA NCEI.
+  196: { cities: [
+    { name: 'Nicosia (Athalassa)', lat: 35.1408, lng: 33.3967, area: 'Central plain', hub: true, source: { provider: 'Cyprus Department of Meteorology via WMO', period: '1991–2020', url: 'https://www.nodc.noaa.gov/archive/arc0216/0253808/1.1/data/0-data/Region-6-WMO-Normals-9120/Cyprus/CSV/AthalassaRadiosonde_17607.csv' } },
+    { name: 'Larnaka Airport', lat: 34.8733, lng: 33.6172, area: 'South-east coast', hi: [17.1,17.5,19.9,23,27,30.6,33,33.3,31.4,28.3,23.3,18.9], lo: [7.8,7.6,9.1,12.1,16.4,20.1,22.6,23,20.6,17.5,13.2,9.7], pr: [83.2,47.4,30.3,15.8,11.5,2.1,0.7,0.4,5.2,16,42,95.4], source: { provider: 'Cyprus Department of Meteorology via WMO', period: '1991–2020', url: 'https://www.nodc.noaa.gov/archive/arc0216/0253808/1.1/data/0-data/Region-6-WMO-Normals-9120/Cyprus/CSV/LarnakaAirport_17609.csv' } },
+    { name: 'Pafos Airport', lat: 34.718, lng: 32.485, area: 'West coast', hi: [17.3,17.6,19.2,21.8,24.9,28.1,30.4,31,29.4,27,23.1,19.3], lo: [8.6,8.5,9.6,11.9,15.2,18.5,21,21.7,19.8,17.2,13.4,10.4], pr: [89.5,60.1,34.5,15.2,11.1,1.6,0.2,0.1,4.2,21.7,57.5,97.6], source: { provider: 'Cyprus Department of Meteorology via WMO', period: '1991–2020', url: 'https://www.nodc.noaa.gov/archive/arc0216/0253808/1.1/data/0-data/Region-6-WMO-Normals-9120/Cyprus/CSV/PafosAirport_17600.csv' } },
+  ] },
   // Sarajevo and Mostar: FHMZ observations distributed by WMO, 1991–2020.
   70: { cities: [
     { name: 'Sarajevo', lat: 43.87, lng: 18.43, area: 'Sarajevo basin', hub: true, hi: [4.1,6.6,11.5,16.5,21.4,25.4,27.8,28.3,22.5,17.3,10.6,4.3], lo: [-2.9,-1.9,1.4,5.1,9,12.6,14.2,14.3,10.4,6.5,2.8,-1.7], pr: [68.3,67.3,66.7,78.1,88.7,87.8,75.1,62.9,89.3,91.4,84.9,89], source: { provider: 'FHMZ via WMO', period: '1991–2020', url: 'https://worldweather.wmo.int/en/json/13_en.json' } },

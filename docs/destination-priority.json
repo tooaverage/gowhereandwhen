@@ -74,6 +74,13 @@
       "url": "https://www.mcst.go.kr/english/statistics/statistics.jsp?pType=03"
     },
     {
+      "iso": 196,
+      "name": "Cyprus",
+      "arrivals2024": 4040200,
+      "source": "Republic of Cyprus Statistical Service, 2024 tourist arrivals, retrieved 13 December 2026; covers the Republic's survey, not all island territories",
+      "url": "https://www.gov.cy/en/economy-and-finance/tourism-statistics-2024/"
+    },
+    {
       "iso": 634,
       "name": "Qatar",
       "visitors2024Approx": 5080000,

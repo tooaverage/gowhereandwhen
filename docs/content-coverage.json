@@ -75,6 +75,13 @@
         "url": "https://www.mcst.go.kr/english/statistics/statistics.jsp?pType=03"
       },
       {
+        "iso": 196,
+        "name": "Cyprus",
+        "arrivals2024": 4040200,
+        "source": "Republic of Cyprus Statistical Service, 2024 tourist arrivals, retrieved 13 December 2026; covers the Republic's survey, not all island territories",
+        "url": "https://www.gov.cy/en/economy-and-finance/tourism-statistics-2024/"
+      },
+      {
         "iso": 634,
         "name": "Qatar",
         "visitors2024Approx": 5080000,
@@ -307,6 +314,19 @@
       "hasGuide": true,
       "cityCount": 1,
       "sourcedCityCount": 1,
+      "regionalPrototype": false,
+      "editorialStatus": "needs-review"
+    },
+    {
+      "iso": 196,
+      "name": "Cyprus",
+      "arrivalsRank": null,
+      "queueEvidence": "Republic of Cyprus Statistical Service, 2024 tourist arrivals, retrieved 13 December 2026; covers the Republic's survey, not all island territories",
+      "slug": "cyprus",
+      "region": "Europe",
+      "hasGuide": true,
+      "cityCount": 3,
+      "sourcedCityCount": 3,
       "regionalPrototype": false,
       "editorialStatus": "needs-review"
     },
@@ -1373,18 +1393,6 @@
       "arrivalsRank": null,
       "slug": null,
       "region": "Africa & Middle East",
-      "hasGuide": false,
-      "cityCount": 0,
-      "sourcedCityCount": 0,
-      "regionalPrototype": false,
-      "editorialStatus": "needs-review"
-    },
-    {
-      "iso": 196,
-      "name": "Cyprus",
-      "arrivalsRank": null,
-      "slug": null,
-      "region": "Europe",
       "hasGuide": false,
       "cityCount": 0,
       "sourcedCityCount": 0,

@@ -1,0 +1,173 @@
+[
+  {
+    "iso": 196,
+    "name": "Nicosia (Athalassa)",
+    "region": "Central plain",
+    "station": "AthalassaRadiosonde_17607",
+    "lat": 35.1408,
+    "lng": 33.3967,
+    "hi": [
+      15.8,
+      16.6,
+      20.0,
+      24.7,
+      29.8,
+      34.4,
+      37.5,
+      37.4,
+      34.0,
+      29.2,
+      22.7,
+      17.7
+    ],
+    "lo": [
+      5.7,
+      5.8,
+      7.6,
+      10.8,
+      15.3,
+      19.8,
+      22.6,
+      22.5,
+      19.4,
+      15.9,
+      10.8,
+      7.3
+    ],
+    "pr": [
+      53.2,
+      41.5,
+      29.1,
+      21.1,
+      26.2,
+      14.5,
+      4.9,
+      1.2,
+      10.8,
+      24.4,
+      39.3,
+      64.1
+    ],
+    "source": {
+      "provider": "Cyprus Department of Meteorology, WMO 1991–2020 normals via NOAA NCEI",
+      "period": "1991–2020",
+      "url": "https://www.nodc.noaa.gov/archive/arc0216/0253808/1.1/data/0-data/Region-6-WMO-Normals-9120/Cyprus/CSV/AthalassaRadiosonde_17607.csv",
+      "metrics": "daily mean maximum/minimum temperature (°C); mean monthly precipitation total (mm)",
+      "derivation": "WMO parameter 3 Mean, parameter 4 Mean and parameter 1 Sum; January–December columns used without conversion"
+    }
+  },
+  {
+    "iso": 196,
+    "name": "Larnaka Airport",
+    "region": "South-east coast",
+    "station": "LarnakaAirport_17609",
+    "lat": 34.8733,
+    "lng": 33.6172,
+    "hi": [
+      17.1,
+      17.5,
+      19.9,
+      23.0,
+      27.0,
+      30.6,
+      33.0,
+      33.3,
+      31.4,
+      28.3,
+      23.3,
+      18.9
+    ],
+    "lo": [
+      7.8,
+      7.6,
+      9.1,
+      12.1,
+      16.4,
+      20.1,
+      22.6,
+      23.0,
+      20.6,
+      17.5,
+      13.2,
+      9.7
+    ],
+    "pr": [
+      83.2,
+      47.4,
+      30.3,
+      15.8,
+      11.5,
+      2.1,
+      0.7,
+      0.4,
+      5.2,
+      16.0,
+      42.0,
+      95.4
+    ],
+    "source": {
+      "provider": "Cyprus Department of Meteorology, WMO 1991–2020 normals via NOAA NCEI",
+      "period": "1991–2020",
+      "url": "https://www.nodc.noaa.gov/archive/arc0216/0253808/1.1/data/0-data/Region-6-WMO-Normals-9120/Cyprus/CSV/LarnakaAirport_17609.csv",
+      "metrics": "daily mean maximum/minimum temperature (°C); mean monthly precipitation total (mm)",
+      "derivation": "WMO parameter 3 Mean, parameter 4 Mean and parameter 1 Sum; January–December columns used without conversion"
+    }
+  },
+  {
+    "iso": 196,
+    "name": "Pafos Airport",
+    "region": "West coast",
+    "station": "PafosAirport_17600",
+    "lat": 34.718,
+    "lng": 32.485,
+    "hi": [
+      17.3,
+      17.6,
+      19.2,
+      21.8,
+      24.9,
+      28.1,
+      30.4,
+      31.0,
+      29.4,
+      27.0,
+      23.1,
+      19.3
+    ],
+    "lo": [
+      8.6,
+      8.5,
+      9.6,
+      11.9,
+      15.2,
+      18.5,
+      21.0,
+      21.7,
+      19.8,
+      17.2,
+      13.4,
+      10.4
+    ],
+    "pr": [
+      89.5,
+      60.1,
+      34.5,
+      15.2,
+      11.1,
+      1.6,
+      0.2,
+      0.1,
+      4.2,
+      21.7,
+      57.5,
+      97.6
+    ],
+    "source": {
+      "provider": "Cyprus Department of Meteorology, WMO 1991–2020 normals via NOAA NCEI",
+      "period": "1991–2020",
+      "url": "https://www.nodc.noaa.gov/archive/arc0216/0253808/1.1/data/0-data/Region-6-WMO-Normals-9120/Cyprus/CSV/PafosAirport_17600.csv",
+      "metrics": "daily mean maximum/minimum temperature (°C); mean monthly precipitation total (mm)",
+      "derivation": "WMO parameter 3 Mean, parameter 4 Mean and parameter 1 Sum; January–December columns used without conversion"
+    }
+  }
+]

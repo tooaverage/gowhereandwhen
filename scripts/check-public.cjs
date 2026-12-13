@@ -16,6 +16,23 @@ for(const url of urls)assert(linked.has(url),url+' orphaned');
 for(const dir of ['storybook','play','cartoon','bureau','prototypes','archive-v1','versions']){function walk(p){for(const d of fs.readdirSync(p,{withFileTypes:true})){const f=path.join(p,d.name);if(d.isDirectory())walk(f);else if(d.name.endsWith('.html'))assert(read(f).includes('noindex,follow'),f+' draft indexable');}}walk(path.join(root,dir));}
 assert(read(path.join(root,'404.html')).includes('noindex'));
 const sourceData=JSON.parse(read(path.resolve(__dirname,'../storybook/data.json'))),publicData=JSON.parse(read(path.join(root,'storybook/data.json')));
+const cyprusSource=require('../climate/cyprus-wmo.json'),cyprusData=sourceData.find(r=>r.iso===196);
+assert.equal(cyprusData.slug,'cyprus');
+assert.equal(cyprusData.cities.length,3);
+for(const key of ['hi','lo','pr'])assert.deepEqual(cyprusData[key],cyprusSource[0][key],`Cyprus Athalassa ${key} matches WMO`);
+for(let i=0;i<3;i++){
+ const city=cyprusData.cities[i],station=cyprusSource[i];
+ assert.equal(city.source.url,station.source.url);
+ for(const key of ['hi','lo','pr'])assert.deepEqual(city[key],station[key],`Cyprus ${station.name} ${key} matches WMO`);
+}
+const cyprus=read(path.join(root,'country/cyprus/index.html'));
+const cyprusSection=cyprus.match(/<section class="guide-section" id="regions">([\s\S]*?)<\/section>/)?.[1];
+assert(cyprusSection&&((cyprusSection.match(/<tr>/g)||[]).length===13),'Cyprus comparison has twelve months');
+assert(cyprus.includes('id="cities"')&&cyprus.includes('Cyprus map with cities rated for the chosen month'));
+assert(cyprusSection.includes('score above uses Nicosia only')&&cyprusSection.includes('Troodos snow'));
+for(const station of cyprusSource)assert(cyprusSection.includes(station.name)&&cyprusSection.includes(station.source.url));
+assert(!/[✦✿☀🌷]/u.test(cyprus),'Cyprus has no pictographs');
+assert(read(path.join(root,'sitemap.xml')).includes('<loc>https://gowhereandwhen.com/country/cyprus/</loc><lastmod>2026-12-13</lastmod>'));
 const bosniaSource=require('../climate/bosnia-wmo.json'),bosniaData=sourceData.find(r=>r.iso===70);
 assert.equal(bosniaData.slug,'bosnia-and-herzegovina');
 assert.equal(bosniaData.cities.length,2);

@@ -1,0 +1,173 @@
+[
+  {
+    "iso": 56,
+    "name": "Brussels",
+    "area": "Central Belgium",
+    "municipalityCode": "21004",
+    "lat": 50.8466,
+    "lng": 4.3528,
+    "hi": [
+      6.5,
+      7.5,
+      11.2,
+      15.4,
+      18.9,
+      21.7,
+      23.8,
+      23.6,
+      20.0,
+      15.3,
+      10.2,
+      6.9
+    ],
+    "lo": [
+      1.1,
+      1.0,
+      2.8,
+      5.0,
+      8.7,
+      11.8,
+      13.8,
+      13.3,
+      10.4,
+      7.4,
+      4.2,
+      1.8
+    ],
+    "pr": [
+      70.6,
+      60.8,
+      55.4,
+      44.8,
+      57.4,
+      68.6,
+      73.7,
+      83.8,
+      63.0,
+      66.2,
+      74.2,
+      85.6
+    ],
+    "source": {
+      "provider": "Royal Meteorological Institute of Belgium (KMI/IRM)",
+      "period": "1991–2020",
+      "url": "https://opendata.meteo.be/ftp/climate/climate_statistics/climate_INS21004_9120_nl.pdf",
+      "method": "Municipal climate statistics: mean daily maximum and minimum temperature; mean monthly precipitation total.",
+      "retrieved": "2026-12-15"
+    }
+  },
+  {
+    "iso": 56,
+    "name": "Ostend",
+    "area": "North Sea coast",
+    "municipalityCode": "35013",
+    "lat": 51.228,
+    "lng": 2.918,
+    "hi": [
+      6.8,
+      7.5,
+      10.2,
+      13.5,
+      16.6,
+      19.3,
+      21.5,
+      21.9,
+      19.3,
+      15.1,
+      10.5,
+      7.3
+    ],
+    "lo": [
+      1.4,
+      1.3,
+      2.9,
+      4.8,
+      8.6,
+      11.5,
+      13.4,
+      13.2,
+      10.7,
+      7.8,
+      4.7,
+      2.2
+    ],
+    "pr": [
+      62.1,
+      56.2,
+      47.3,
+      40.6,
+      53.9,
+      62.5,
+      67.6,
+      83.6,
+      74.0,
+      79.7,
+      87.6,
+      85.8
+    ],
+    "source": {
+      "provider": "Royal Meteorological Institute of Belgium (KMI/IRM)",
+      "period": "1991–2020",
+      "url": "https://opendata.meteo.be/ftp/climate/climate_statistics/climate_INS35013_9120_nl.pdf",
+      "method": "Municipal climate statistics: mean daily maximum and minimum temperature; mean monthly precipitation total.",
+      "retrieved": "2026-12-15"
+    }
+  },
+  {
+    "iso": 56,
+    "name": "Liège",
+    "area": "Eastern Belgium",
+    "municipalityCode": "62063",
+    "lat": 50.6326,
+    "lng": 5.5797,
+    "hi": [
+      6.4,
+      7.3,
+      11.1,
+      15.4,
+      19.0,
+      22.0,
+      24.1,
+      23.9,
+      20.1,
+      15.4,
+      10.2,
+      6.8
+    ],
+    "lo": [
+      1.1,
+      1.1,
+      3.1,
+      5.5,
+      9.4,
+      12.5,
+      14.5,
+      14.1,
+      11.1,
+      8.0,
+      4.5,
+      2.0
+    ],
+    "pr": [
+      72.2,
+      65.9,
+      60.1,
+      52.7,
+      67.7,
+      78.6,
+      78.9,
+      85.2,
+      67.5,
+      67.4,
+      68.3,
+      89.1
+    ],
+    "source": {
+      "provider": "Royal Meteorological Institute of Belgium (KMI/IRM)",
+      "period": "1991–2020",
+      "url": "https://opendata.meteo.be/ftp/climate/climate_statistics/climate_INS62063_9120_nl.pdf",
+      "method": "Municipal climate statistics: mean daily maximum and minimum temperature; mean monthly precipitation total.",
+      "retrieved": "2026-12-15"
+    }
+  }
+]

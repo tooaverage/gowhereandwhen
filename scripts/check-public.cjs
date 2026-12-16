@@ -16,6 +16,22 @@ for(const url of urls)assert(linked.has(url),url+' orphaned');
 for(const dir of ['storybook','play','cartoon','bureau','prototypes','archive-v1','versions']){function walk(p){for(const d of fs.readdirSync(p,{withFileTypes:true})){const f=path.join(p,d.name);if(d.isDirectory())walk(f);else if(d.name.endsWith('.html'))assert(read(f).includes('noindex,follow'),f+' draft indexable');}}walk(path.join(root,dir));}
 assert(read(path.join(root,'404.html')).includes('noindex'));
 const sourceData=JSON.parse(read(path.resolve(__dirname,'../storybook/data.json'))),publicData=JSON.parse(read(path.join(root,'storybook/data.json')));
+const belgiumSource=require('../climate/belgium-kmi.json'),belgiumData=sourceData.find(r=>r.iso===56);
+assert.equal(belgiumData.slug,'belgium');
+assert.equal(belgiumData.cities.length,3);
+for(const key of ['hi','lo','pr'])assert.deepEqual(belgiumData[key],belgiumSource[0][key],`Belgium Brussels ${key} matches KMI`);
+for(let i=0;i<belgiumSource.length;i++){
+ const city=belgiumData.cities[i],place=belgiumSource[i];
+ assert.equal(city.source.url,place.source.url);
+ for(const key of ['hi','lo','pr'])assert.deepEqual(city[key],place[key],`Belgium ${place.name} ${key} matches KMI`);
+}
+const belgium=read(path.join(root,'country/belgium/index.html'));
+const belgiumSection=belgium.match(/<section class="guide-section" id="regions">([\s\S]*?)<\/section>/)?.[1];
+assert(belgiumSection&&((belgiumSection.match(/<tr>/g)||[]).length===13),'Belgium comparison has twelve months');
+assert(belgium.includes('id="cities"')&&belgium.includes('Belgium map with cities rated for the chosen month'));
+for(const place of belgiumSource)assert(belgiumSection.includes(place.name)&&belgiumSection.includes(place.source.url));
+assert(!/[✦✿☀🌷]/u.test(belgium),'Belgium has no pictographs');
+assert(read(path.join(root,'sitemap.xml')).includes('<loc>https://gowhereandwhen.com/country/belgium/</loc><lastmod>2026-12-15</lastmod>'));
 const cyprusSource=require('../climate/cyprus-wmo.json'),cyprusData=sourceData.find(r=>r.iso===196);
 assert.equal(cyprusData.slug,'cyprus');
 assert.equal(cyprusData.cities.length,3);

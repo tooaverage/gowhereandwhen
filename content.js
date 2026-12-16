@@ -6,6 +6,28 @@
    ========================================================================= */
 const CONTENT = [
 
+  { slug: 'belgium', iso: 56, name: 'Belgium',
+    hub: { city: 'Brussels', lat: 50.8466, lng: 4.3528, zoom: 10, iata: 'BRU' },
+    title: 'Best Time to Visit Belgium: Brussels, Ostend and Liège Weather',
+    desc: 'Compare monthly highs, lows and rain for Brussels, the coast at Ostend and eastern Liège, using 1991–2020 Belgian climate statistics.',
+    heroLead: '<strong>May to September</strong> brings milder days to all three places. <strong>Ostend</strong> stays cooler than Brussels in summer.',
+    intro: [
+      'Pick a city or the coast, then compare months. Rain is possible all year.',
+      'The score above uses Brussels. It does not describe the Ardennes or sea conditions.',
+    ],
+    regions: [
+      { icon: 'landmark', h: 'Brussels', p: 'May to September brings warmer days for city walks. April has the least average rain.' },
+      { icon: 'waves', h: 'Ostend coast', p: 'July and August are cooler than Brussels. The weather score does not rate sea conditions.' },
+      { icon: 'landmark', h: 'Liège', p: 'Spring and early autumn are mild for city visits. This city does not represent the Ardennes.' },
+    ],
+    bestFor: [], whatsOn: [], markers: [],
+    faq: [
+      { q: 'When is Belgium warmest?', a: 'July and August have the highest average daytime highs at all three places.' },
+      { q: 'Is Ostend cooler than Brussels in summer?', a: 'Yes. July averages 22°C by day in Ostend and 24°C in Brussels.' },
+      { q: 'Does Belgium have a dry season?', a: 'No. Each of these three places records rain in every month.' },
+    ],
+  },
+
   { slug: 'cyprus', iso: 196, name: 'Cyprus',
     hub: { city: 'Nicosia', lat: 35.1408, lng: 33.3967, zoom: 10, iata: 'LCA' },
     title: 'Best Time to Visit Cyprus: Nicosia, Larnaka and Pafos Weather',

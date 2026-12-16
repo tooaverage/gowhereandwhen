@@ -392,6 +392,18 @@
       "editorialStatus": "needs-review"
     },
     {
+      "iso": 56,
+      "name": "Belgium",
+      "arrivalsRank": null,
+      "slug": "belgium",
+      "region": "Europe",
+      "hasGuide": true,
+      "cityCount": 3,
+      "sourcedCityCount": 3,
+      "regionalPrototype": false,
+      "editorialStatus": "needs-review"
+    },
+    {
       "iso": 70,
       "name": "Bosnia and Herzegovina",
       "arrivalsRank": null,
@@ -1210,18 +1222,6 @@
     {
       "iso": 112,
       "name": "Belarus",
-      "arrivalsRank": null,
-      "slug": null,
-      "region": "Europe",
-      "hasGuide": false,
-      "cityCount": 0,
-      "sourcedCityCount": 0,
-      "regionalPrototype": false,
-      "editorialStatus": "needs-review"
-    },
-    {
-      "iso": 56,
-      "name": "Belgium",
       "arrivalsRank": null,
       "slug": null,
       "region": "Europe",

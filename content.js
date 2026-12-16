@@ -6,6 +6,27 @@
    ========================================================================= */
 const CONTENT = [
 
+  { slug: 'luxembourg', iso: 442, name: 'Luxembourg',
+    hub: { city: 'Luxembourg', lat: 49.616667, lng: 6.216667, zoom: 11, iata: 'LUX' },
+    title: 'Best Time to Visit Luxembourg: City Weather by Month',
+    desc: 'Compare 12 months of Luxembourg City highs, lows and rain or snow from MeteoLux climate records.',
+    heroLead: '<strong>June to August</strong> has the warmest city days. For the Mullerthal trails, check local conditions before you go.',
+    intro: [
+      'Compare city weather by month, then choose the places you want to see.',
+      'The score uses Luxembourg City. It does not rate rural trails or snow.',
+    ],
+    regions: [
+      { icon: 'landmark', h: 'Luxembourg City', p: 'June to August average 21–23°C by day. Spring and autumn are cooler.' },
+      { icon: 'footprints', h: 'Mullerthal', p: 'Explore the marked trails. City weather cannot show conditions on the paths.' },
+      { icon: 'grape', h: 'Moselle', p: 'Visit the wine villages. Check local events and weather for your dates.' },
+    ],
+    bestFor: [], whatsOn: [], markers: [],
+    faq: [
+      { q: 'When is Luxembourg City warmest?', a: 'July averages 23.2°C by day, the highest month in this 1981–2010 record.' },
+      { q: 'Is Luxembourg dry in summer?', a: 'No. The city station averages more than 70 mm of precipitation in each summer month.' },
+    ],
+  },
+
   { slug: 'belgium', iso: 56, name: 'Belgium',
     hub: { city: 'Brussels', lat: 50.8466, lng: 4.3528, zoom: 10, iata: 'BRU' },
     title: 'Best Time to Visit Belgium: Brussels, Ostend and Liège Weather',

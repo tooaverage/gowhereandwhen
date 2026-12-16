@@ -16,6 +16,14 @@ for(const url of urls)assert(linked.has(url),url+' orphaned');
 for(const dir of ['storybook','play','cartoon','bureau','prototypes','archive-v1','versions']){function walk(p){for(const d of fs.readdirSync(p,{withFileTypes:true})){const f=path.join(p,d.name);if(d.isDirectory())walk(f);else if(d.name.endsWith('.html'))assert(read(f).includes('noindex,follow'),f+' draft indexable');}}walk(path.join(root,dir));}
 assert(read(path.join(root,'404.html')).includes('noindex'));
 const sourceData=JSON.parse(read(path.resolve(__dirname,'../storybook/data.json'))),publicData=JSON.parse(read(path.join(root,'storybook/data.json')));
+const luxSource=require('../climate/luxembourg-wmo.json'),luxData=sourceData.find(r=>r.iso===442);
+assert.equal(luxData.slug,'luxembourg');
+for(const key of ['hi','lo','pr'])assert.deepEqual(luxData[key],luxSource[key],`Luxembourg ${key} matches WMO`);
+const lux=read(path.join(root,'country/luxembourg/index.html'));
+const luxSection=lux.match(/<section class="guide-section" id="regions">([\s\S]*?)<\/section>/)?.[1];
+assert(luxSection&&((luxSection.match(/<tr>/g)||[]).length===13),'Luxembourg has twelve sourced months');
+assert(luxSection.includes(luxSource.source.url)&&luxSection.includes('Mullerthal trails'));
+assert(read(path.join(root,'sitemap.xml')).includes('<loc>https://gowhereandwhen.com/country/luxembourg/</loc><lastmod>2026-12-16</lastmod>'));
 const belgiumSource=require('../climate/belgium-kmi.json'),belgiumData=sourceData.find(r=>r.iso===56);
 assert.equal(belgiumData.slug,'belgium');
 assert.equal(belgiumData.cities.length,3);

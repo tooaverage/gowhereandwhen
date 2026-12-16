@@ -1,3 +1,10 @@
+## 2026-12-16: Luxembourg City guide, release candidate
+
+- Intended URL: https://gowhereandwhen.com/country/luxembourg/ . Before: a map record with approximate, undocumented Luxembourg values and no guide. After: MeteoLux/WMO 1981–2010 daily average high and low, monthly precipitation for all twelve months, a concise city and trail decision, and an accessible source disclosure. No competing child URL, travel itinerary, Germany recommendation rollout or paid integration.
+- [WMO Luxembourg climate record](https://worldweather.wmo.int/en/json/192_en.json) supplies all 36 values in `climate/luxembourg-wmo.json`; each month was parsed by month number and checked against the station record. The older 1981–2010 period is named, not presented as current weather. [Visit Luxembourg's Mullerthal guide](https://www.visitluxembourg.com/destinations/mullerthal) and [Moselle guide](https://www.visitluxembourg.com/destinations/regions/moselle) support the named travel areas. Luxembourg is unranked in the arrivals queue; no comparable global rank is claimed.
+- A single city record cannot describe the Éislek, Mullerthal paths, valley weather or snow. No regional climate map or complete route is claimed. The fixed global weather scale is unchanged. Production has 82/202 guides until deploy; success would make 83/202, 69 short of 152. No paid API/cloud generation or C$25 pilot activation/spend; local allowance usage unavailable.
+- Storybook generation, `npm run build` and `npm run check` passed for 100 canonical pages. The first browser preview caught a missing section and 320px overflow caused by copying the raw generator page instead of the shared Storybook template; rebuilt through the existing game and Storybook pipeline. Recheck: 12 table rows, four disclosure links, no page overflow at 320px, 390px or desktop. The phone table scrolls within its container. Prior production Lighthouse run 49680568792 passed; performance floor remains open. Publication and live audit follow.
+
 # Content releases
 
 ## 2026-12-15: Belgium three-place guide, release candidate

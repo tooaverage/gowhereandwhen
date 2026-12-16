@@ -1,0 +1,57 @@
+{
+  "iso": 442,
+  "name": "Luxembourg City",
+  "station": "Luxembourg",
+  "lat": 49.616667,
+  "lng": 6.216667,
+  "hi": [
+    3.1,
+    4.7,
+    9.1,
+    13.3,
+    17.8,
+    20.7,
+    23.2,
+    22.8,
+    18.4,
+    13.1,
+    7.3,
+    3.9
+  ],
+  "lo": [
+    -1.6,
+    -1.3,
+    1.6,
+    4.4,
+    8.4,
+    11.1,
+    13.3,
+    13.0,
+    10.0,
+    6.3,
+    2.2,
+    -0.5
+  ],
+  "pr": [
+    76.6,
+    62.5,
+    69.1,
+    58.2,
+    78.5,
+    79.9,
+    71.0,
+    75.4,
+    76.3,
+    86.8,
+    76.0,
+    86.7
+  ],
+  "source": {
+    "provider": "MeteoLux through WMO World Weather Information Service",
+    "period": "1981\u20132010",
+    "url": "https://worldweather.wmo.int/en/json/192_en.json",
+    "cityUrl": "https://worldweather.wmo.int/en/city.html?cityId=192",
+    "metrics": "mean daily maximum/minimum temperature (\u00b0C); mean monthly precipitation total (mm)",
+    "note": "WMO city climate record, not a forecast. Coordinates are WMO city coordinates."
+  }
+}

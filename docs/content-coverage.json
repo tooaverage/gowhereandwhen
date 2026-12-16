@@ -740,6 +740,18 @@
       "editorialStatus": "needs-review"
     },
     {
+      "iso": 442,
+      "name": "Luxembourg",
+      "arrivalsRank": null,
+      "slug": "luxembourg",
+      "region": "Europe",
+      "hasGuide": true,
+      "cityCount": 0,
+      "sourcedCityCount": 0,
+      "regionalPrototype": false,
+      "editorialStatus": "needs-review"
+    },
+    {
       "iso": 462,
       "name": "Maldives",
       "arrivalsRank": null,
@@ -1834,18 +1846,6 @@
     {
       "iso": 440,
       "name": "Lithuania",
-      "arrivalsRank": null,
-      "slug": null,
-      "region": "Europe",
-      "hasGuide": false,
-      "cityCount": 0,
-      "sourcedCityCount": 0,
-      "regionalPrototype": false,
-      "editorialStatus": "needs-review"
-    },
-    {
-      "iso": 442,
-      "name": "Luxembourg",
       "arrivalsRank": null,
       "slug": null,
       "region": "Europe",

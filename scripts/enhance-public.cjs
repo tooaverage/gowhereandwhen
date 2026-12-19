@@ -57,7 +57,7 @@ module.exports=function enhancePublic(root,out){
    html=html.replace('<span class="brand-symbol" aria-hidden="true">✦</span>','<img class="brand-mark" src="/storybook/assets/logo.svg" alt="" width="34" height="34">');
    html=html.replace('<section class="guide-section" id="months">',require('./luxembourg-weather.cjs')()+'<section class="guide-section" id="months">');
    html=html.replace('<a href="#months">By month</a>','<a href="#regions">Weather</a><a href="#months">Months</a>');
-   html=html.replace('Your year in Luxembourg','Luxembourg City weather by month').replace('Luxembourg month by month','Luxembourg City weather by month').replace('<div class="k">Best month</div>','<div class="k">Top city score</div>');
+   html=html.replace('Your year in Luxembourg','Luxembourg City weather by month').replace('Luxembourg month by month','Explore each month').replace('<div class="k">Best month</div>','<div class="k">Top city score</div>');
    for(const heading of ['The year at a glance','Best time to visit Luxembourg for','What is on, and when'])html=html.replace(new RegExp('<section class="guide-section"><div class="wrap(?: prose)?">\\s*<h2>'+heading+'<\\/h2>[\\s\\S]*?<\\/section>'),'');
    html=html.replace(/<section class="season-summary">[\s\S]*?<\/section>/,'');
    html=html.replace(/<section class="guide-section" id="watch-out">[\s\S]*?<\/section>/,'').replace('<a href="#watch-out">Watch out</a>','');

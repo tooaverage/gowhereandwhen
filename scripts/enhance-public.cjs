@@ -54,6 +54,7 @@ module.exports=function enhancePublic(root,out){
   html=html.replace(/<title>.*?<\/title>/,`<title>${esc(title)} | GoWhereAndWhen</title>`);
   html=html.replace('Find your best time to visit','Best time to visit');
   if(r.slug==='luxembourg'){
+   html=html.replace('<body class="game-guide">','<body class="game-guide luxembourg-guide">');
    html=html.replace('<span class="brand-symbol" aria-hidden="true">✦</span>','<img class="brand-mark" src="/storybook/assets/logo.svg" alt="" width="34" height="34">');
    html=html.replace('<section class="guide-section" id="months">',require('./luxembourg-weather.cjs')()+'<section class="guide-section" id="months">');
    html=html.replace('<a href="#months">By month</a>','<a href="#regions">Weather</a><a href="#months">Months</a>');

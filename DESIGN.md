@@ -66,3 +66,6 @@ The 3 December Lighthouse sweep also found Saudi Arabia's 40px city-map zoom but
 ### Long country titles on narrow phones, 9 December 2026
 
 At 320px, the Bosnia and Herzegovina hero title clipped inside its fixed hero even though the page had no horizontal overflow. Shared long-place titles use a smaller size and allow word breaks below 360px. Check the rendered text itself at 320px and 390px, not just document scroll width; keep the country name readable without hiding letters. The Bosnia guide was visually checked at both widths and desktop after the fix.
+# 2026-12-20: Luxembourg title contrast
+
+The Luxembourg hero title uses a solid navy backing so it stays readable when the 3D map falls back to a pale background. At 320px, fit the whole country name on one line. Check 320px, 390px and desktop after changes to the hero title or its padding.

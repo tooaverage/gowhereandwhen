@@ -83,3 +83,6 @@
 .ins-switch a:focus-visible{outline:3px solid #327da0;outline-offset:2px}
 .ins-panel[hidden]{display:none}
 @media (max-width:360px){.game-hero:has(.long-place) .hero-heading h1{font-size:2.3rem;overflow-wrap:anywhere}}
+/* Keep the Luxembourg title readable when the 3D map cannot render. */
+.luxembourg-guide .hero-heading h1{display:table;max-width:100%;padding:8px 12px;border-radius:8px;background:#243f50;color:#fffbed;text-shadow:none}
+@media(max-width:360px){.luxembourg-guide .hero-heading h1.long-place{font-size:2rem;overflow-wrap:normal}}

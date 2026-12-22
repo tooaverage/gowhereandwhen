@@ -20,6 +20,11 @@ const luxSource=require('../climate/luxembourg-wmo.json'),luxData=sourceData.fin
 assert.equal(luxData.slug,'luxembourg');
 for(const key of ['hi','lo','pr'])assert.deepEqual(luxData[key],luxSource[key],`Luxembourg ${key} matches WMO`);
 const lux=read(path.join(root,'country/luxembourg/index.html'));
+const cuba=read(path.join(root,'country/cuba/index.html'));
+assert(cuba.includes('June to November; most active from mid-August to mid-October.'),'Cuba Atlantic season');
+assert(cuba.includes('<h3>Rainy season</h3><p class="mb-0">May to October.</p>'),'Cuba rainy season');
+assert(cuba.includes('<details class="guide-sources"><summary>Cuba sources and limits</summary>'),'Cuba source disclosure');
+assert(!/prices are lower|mornings are often clear|sunniest and calmest|clearest water/.test(cuba),'Cuba unsupported claims');
 const luxSection=lux.match(/<section class="guide-section" id="regions">([\s\S]*?)<\/section>/)?.[1];
 assert(luxSection&&((luxSection.match(/<tr>/g)||[]).length===13),'Luxembourg has twelve sourced months');
 assert(luxSection.includes(luxSource.source.url)&&luxSection.includes('Mullerthal trails'));

@@ -119,6 +119,8 @@ Treat corrections as evidence. Do not defend stylistic habits. Flag a conflict w
 
 ## Ratchet log
 
+- **2026-12-22, Cuba checked page:** The old Havana guide inferred cheaper travel, clear water and calm seas from a city weather score. Remove those claims until local price and sea evidence supports them. Name the Havana score limit beside seasonal advice, distinguish Cuba's rainy season from the longer Atlantic hurricane season, and link the season sources in an accessible disclosure. Check the rendered guide at phone and desktop widths. This is a Cuba correction; other guides remain for checked batches.
+
 - **2026-12-19, Luxembourg checked page:** Adjacent chart title, table heading and month-detail heading should name their different jobs. Keep the chart title; name the table's monthly averages and the month-card exploration. Check all three rendered labels together at phone and desktop widths. This is a page correction, not a site-wide heading rewrite.
 
 - **2026-11-24, India checked page:** The old lead treated Delhi's weather window as a national answer and paired it with broad, unsourced mountain and beach claims. Name the Delhi score limit next to it and compare sourced places before giving India-wide timing advice. Keep monsoon timing regional; do not infer sea conditions or mountain access from city temperatures. Check twelve months of highs, lows and rain against the named stations, then inspect the rendered guide at phone and desktop sizes. This applies to the India batch; other guides remain for checked review.

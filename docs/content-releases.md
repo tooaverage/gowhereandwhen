@@ -12,6 +12,12 @@
 
 # Content releases
 
+## 2026-12-22 — Cuba season and evidence correction
+
+- Existing URL: https://gowhereandwhen.com/country/cuba/ . Before: Havana weather was used to imply cheap summer travel, calm seas and clear diving water; a watch-out box mislabeled the rainy and Atlantic hurricane seasons. After: the lead and FAQ give the Cuba rainy season and Atlantic storm window, name Havana's score limit, remove unsupported price and sea claims, and link sources in a disclosure. No new URL or rating change.
+- Sources checked: [Cuba hydrometeorology report](https://alliancehydromet.org/wp-content/uploads/2025/03/20241020-CHD-Report-Cuba300924-v6.0en-Firmado-AEMET-INSMET.pdf) (INSMET/AEMET, 2024, pp. 8–9) for May–October rain and regional differences; [National Hurricane Center](https://www.nhc.noaa.gov/climo/) for June–November Atlantic season and mid-August–mid-October activity. These do not validate the older Havana monthly inputs. Station provenance, coastal weather, sea conditions and prices remain gaps.
+- Regenerated through `gen.js`, `game-lab/build.py` and Storybook; build/check/diff passed. Local Chrome CDP at 320/390/1280px confirmed no page overflow, revised lead, disclosure and corrected watch-out. Lighthouse baseline from latest successful production report 50647653228: Luxembourg 95 performance/100 accessibility/96 best practices/100 SEO; not a Cuba-specific audit. Publication and live verification pending.
+
 ## 2026-12-15: Belgium three-place guide, release candidate
 
 - Intended URL: https://gowhereandwhen.com/country/belgium/ . Intent: choose a month for Brussels, Ostend or Liège. Before: map record only. After: three-place geographic map and twelve-month high/low/rain comparison, with short coast and city choices. No child URL or Travel itinerary; the Germany recommendation preview remains unpublished.

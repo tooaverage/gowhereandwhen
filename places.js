@@ -268,7 +268,7 @@ const PLACES = {
         { name: 'Boracay', lat: 11.97, lng: 121.93, tier: 30, nights: 2, via: 'Fly via Manila, or ferry to Caticlan', p: 'White Beach, sunset paraws and the party. Skip it if that is not your thing.' },
         { name: 'Moalboal', lat: 9.94, lng: 123.40, tier: 7, nights: 2, via: 'Fly to Cebu, then bus, 3 hours', alt: { Boracay: 'Fly to Cebu, then bus, 3 hours' }, lab: 'l', off: [-30, -12], p: 'The sardine run right off the beach, and Kawasan falls canyoneering.' },
         { name: 'Bohol', lat: 9.58, lng: 123.75, tier: 14, nights: 2, via: 'Ferry from Cebu City, 2 hours', off: [26, 22], p: 'Chocolate Hills, tarsiers and the Loboc river, from a base on Panglao.' },
-        { name: 'Siquijor', lat: 9.20, lng: 123.55, tier: 30, nights: 2, via: 'Ferry, 1.5 hours', lab: 'l', off: [-14, 34], p: 'Waterfalls, cliff jumps and empty roads. The quietest island on the route.' },
+        { name: 'Siquijor', lat: 9.20, lng: 123.55, tier: 30, nights: 2, via: 'Ferry, 2 hours', lab: 'l', off: [-14, 34], p: 'Waterfalls, cliff jumps and empty roads. The quietest island on the route.' },
         { name: 'Siargao', lat: 9.85, lng: 126.05, tier: 14, nights: 3, via: 'Fly from Cebu, 1 hour', p: 'Cloud 9 surf, island hopping to Naked and Daku, and Sugba lagoon. Fly home via Cebu or Manila.' },
       ],
       sources: [

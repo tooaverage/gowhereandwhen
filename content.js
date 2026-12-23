@@ -398,7 +398,7 @@ const CONTENT = [
   { slug: 'italy', iso: 380, name: 'Italy',
     hub: { city: 'Rome', lat: 41.9028, lng: 12.4964, zoom: 11, iata: 'ROM' },
     title: 'Best Time to Visit Italy: Rome Weather Month by Month',
-    desc: 'The best time to visit Italy is spring, April to June, and September to October, with warm, dry days and lighter crowds.',
+    desc: 'Compare Rome, Milan, Venice, Florence, Naples and Palermo weather by month before choosing when to visit Italy.',
     heroLead: 'Go in <strong>spring, April to June</strong>, or <strong>September to October</strong>, for warm, dry days and thinner crowds. <strong>July and August</strong> are hot and packed, and <strong>winter</strong> is cool and quiet, ideal for art cities without the queues.',
     intro: [
       'Italy is at its best in the shoulder seasons. The ratings key off Rome, where spring and early autumn bring warm, dry, comfortable weather and the great sights without the August crush. Locals take their own holidays in August, so cities can feel both crowded with tourists and shut for the season.',
@@ -420,9 +420,9 @@ const CONTENT = [
       { icon: 'grape', h: 'Harvest, September', p: 'The vendemmia and olive harvest fill the countryside with festivals and new wine.' },
     ],
     faq: [
-      { q: 'What is the best time to visit Italy?', a: 'Spring, April to June, and September to October, when the weather is warm and dry and the crowds are lighter than in high summer.' },
-      { q: 'Is Italy too hot in summer?', a: 'July and August are hot, especially inland in Rome and Florence, and very crowded. The coast and the mountains are more comfortable, but spring and autumn are easier overall.' },
-      { q: 'When is the best time for the Amalfi Coast?', a: 'June and September, with warm sea and sunshine but without the peak August prices and crowds.' },
+      { q: 'What is the best time to visit Italy?', a: 'Compare spring and autumn for city walks. The best month depends on where you go.' },
+      { q: 'Is Italy too hot in summer?', a: 'Rome averages 32°C by day in July. Milan averages 29°C, and mountain weather needs a separate check.' },
+      { q: 'When is the best time for the Amalfi Coast?', a: 'Compare June and September for your plans. The city weather table cannot show Amalfi sea warmth or local crowds.' },
     ],
     markers: [{ mon: 'May', kind: 'bloom' }, { mon: 'Oct', kind: 'leaf' }],
   },

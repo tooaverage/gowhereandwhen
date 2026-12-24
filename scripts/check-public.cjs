@@ -336,6 +336,7 @@ const mexicoSection=mexico.match(/<section class="guide-section" id="regions">([
 assert(mexicoSection,'Mexico regional table missing');
 assert.equal((mexicoSection.match(/<tr>/g)||[]).length,13,'Mexico table has header and twelve months');
 assert(mexico.includes('The score above uses Mexico City.')&&mexico.includes('Storm dates show a season, not a local forecast.'),'Mexico score and storm limits');
+assert(mexicoSection.includes('Cabo San Lucas has about 19 mm of rain. Puerto Vallarta has 318 mm')&&mexicoSection.includes('Mexico weather service: regional rain seasons'),'Mexico July comparison and regional source');
 assert(!mexico.includes('The quietest, cheapest stretch of the year.')&&!/[✿☀🌷]/u.test(mexico),'Mexico copy and pictographs');
 for(const city of require('../climate/mexico.json')){
  assert(mexicoSection.includes(city.name)&&mexicoSection.includes(city.source.url.replaceAll('&','&amp;')),city.name+' source visible');

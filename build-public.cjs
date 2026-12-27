@@ -44,3 +44,4 @@ console.log(`Public website built: Storybook homepage and ${count} country guide
 
 require('./scripts/enhance-public.cjs')(root,out);
 require('./scripts/monetize-public.cjs')(root,out);
+require('./scripts/philippines-layout.cjs')(out);

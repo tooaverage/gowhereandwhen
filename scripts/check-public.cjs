@@ -167,6 +167,8 @@ assert(!bahamas.includes('The quietest, cheapest stretch of the year.')&&!/[âœ¦â
 assert(read(path.join(root,'sitemap.xml')).includes('<loc>https://gowhereandwhen.com/country/bahamas/</loc><lastmod>2026-12-03</lastmod>'),'Bahamas sitemap lastmod');
 assert.deepEqual(publicData.map(({lead,...record})=>record),sourceData.map(({lead,...record})=>[36,704].includes(record.iso)?{...record,markers:[]}:record),'Weather data, scores, cities and map destinations preserved');
 const philippines=read(path.join(root,'country/philippines/index.html'));assert(philippines.includes('id="island-life"'));assert(philippines.includes('island-life.js'));assert(philippines.includes('data-booking-type="accommodation"'));
+assert.deepEqual([...philippines.matchAll(/<section class="guide-section[^>]*? id="([^"]+)"/g)].map(m=>m[1]),['best-for','watch-out','months','cities','island-life','stay','route','getting-around','bohol','longer-stays'],'Philippines section order');
+assert(philippines.includes('Sources for Bohol')&&!philippines.includes('island-kicker">'),'Philippines Bohol sources and plain headings');
 const vietnam=read(path.join(root,'country/vietnam/index.html'));
 const vietnamSection=vietnam.match(/<section class="guide-section" id="regions">([\s\S]*?)<\/section>/)?.[1];
 assert(vietnamSection&&((vietnamSection.match(/<tr>/g)||[]).length===13),'Vietnam three-city twelve-month comparison');
